@@ -1,6 +1,6 @@
 #!/bin/sh
 # Assembles and runs one module test in its own build folder:
-#   tools/t.sh noise rng jmath      builds test/t_noise.s with src/noise.s, src/rng.s, src/jmath.s and src/rt.s
+#   tools/t.sh noise rng jmath jobs      builds test/t_noise.s with src/noise.s, src/rng.s, src/jmath.s, src/jobs.s and src/rt.s
 # ASFLAGS="-Wa,-defsym,NAME=1" sets assembler symbols.
 # TN=name uses test/t_<name>.s with the listed modules only.
 set -e

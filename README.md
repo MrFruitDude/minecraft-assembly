@@ -80,7 +80,7 @@ How each was measured, with the spread and what was left out, is in [docs/OPTIMI
 [docs/CONVENTIONS.md](docs/CONVENTIONS.md) has the rules, [docs/API.md](docs/API.md) every function, and [docs/PARITY.md](docs/PARITY.md) the design of the second stage. Horizon's source belongs in `reference/horizon`.
 
 ```sh
-tools/t.sh rng jmath                 # one module's test
+tools/t.sh rng jmath jobs              # one module's test
 make build/minecraft-asm-harness && test/e2e.sh   # the whole game, offscreen
 ```
 
