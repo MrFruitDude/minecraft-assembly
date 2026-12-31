@@ -73,7 +73,16 @@ Measured on one M4 Max. Each row is the same work before and after, or in both p
 | A search for a village that finds none, 100 chunks around | 17 s | 1.76 s |
 | Lighting jobs for eight edits of one block | 72 | 16 |
 
-How each was measured, with the spread and what was left out, is in [docs/OPTIMISE.md](docs/OPTIMISE.md). [bench/](bench/README.md) compares the game with Horizon and Minecraft. Its whole-game numbers are not equal work, and it says why.
+One frame in 4K, standing still, view distance 16, drawn off the screen, medians of 3 or 4 starts:
+
+| | rays off | first version with rays | rays now |
+|---|---:|---:|---:|
+| Noon | 0.55 ms | 3.5 ms | 3.8 ms |
+| Dusk | not measured | 4.2 ms | 5.0 ms |
+
+So rays are 9 to 21 percent slower per frame than in their first version. That pays for steady reflections, coloured glass and a correct view under water. Memory with rays went down by about a tenth, to 2.1 to 2.2 GiB; without them it is 1.1 GiB. In some of the noon starts the GPU hung (see above).
+
+How the first table was measured, with the spread and what was left out, is in [docs/OPTIMISE.md](docs/OPTIMISE.md). [bench/](bench/README.md) compares the game with Horizon and Minecraft. Its whole-game numbers are not equal work, and it says why.
 
 ## Work on it
 
