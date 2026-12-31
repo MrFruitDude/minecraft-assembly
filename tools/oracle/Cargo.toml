@@ -1,0 +1,23 @@
+# Test tooling only, never part of the game. Links the real Horizon crates and dumps
+# expected values, so the assembly is checked against the original and not against itself.
+[package]
+name = "oracle"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-3.0-or-later"
+publish = false
+
+[workspace]
+
+[dependencies]
+horizon-core = { path = "../../reference/horizon/crates/horizon-core" }
+horizon-world = { path = "../../reference/horizon/crates/horizon-world" }
+
+[profile.dev]
+debug = 0
+opt-level = 1
+incremental = false
+
+# Horizon's workspace patches this crate, and horizon-threads needs the patched version.
+[patch.crates-io]
+libmimalloc-sys = { path = "../../reference/horizon/third_party/libmimalloc-sys" }

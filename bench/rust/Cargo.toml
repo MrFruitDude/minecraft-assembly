@@ -1,0 +1,19 @@
+# Benchmark only, never part of the game. The same work as bench/micro.s with Horizon's own crate.
+# horizon-core is all it needs, so the libmimalloc-sys patch of tools/oracle (for horizon-world) is not used.
+[package]
+name = "micro"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-3.0-or-later"
+publish = false
+
+[workspace]
+
+[dependencies]
+horizon-core = { path = "../../reference/horizon/crates/horizon-core" }
+
+# Horizon's shipping profile ([profile.release] in its Cargo.toml). Its macOS release build sets no RUSTFLAGS
+# (game-build.yml), so there is no target-cpu here either.
+[profile.release]
+lto = "thin"
+codegen-units = 1

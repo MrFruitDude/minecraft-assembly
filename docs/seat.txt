@@ -1,0 +1,171 @@
+# What a player's turn changes (test/seat.py checks it). name or name[offset:bytes], a letter, a remark.
+# A name that several modules have gets its module in front: blkgame.bg.
+# P the player's: into the seat. W the world's: stays. S scratch: not read again later. H the host's screen or file: a
+# guest's turn must not get there.
+ts_pl P the test's PL; in the game G_PL of main.s
+_sv_inv P
+_sv_vit P
+_sv_menu P
+_sv_hand P
+_sv_open P
+_sv_dead P
+sv_be P block entities behind the menu: pointers, look them up again
+sv_menupos P
+sv_vehicle P
+sv_title P
+sv_nextid P number of the menu
+sv_ender P
+sv_nlist S loot being handed out
+sv_seqs W
+_gm_prev P
+_gm_cam P whom a spectator looks through
+cam_on P
+cam_at P
+_player_fly_speed P the spectator's wheel
+_ai_player P
+_passive_owner P
+_passive_player_uuid P
+_book_known P
+tk_seen P what _book_tick saw last; 0 makes it look at everything again, then tk_has need not go into the seat
+tk_has P 8192 bytes, see tk_seen
+_bg_sleeping P
+_bg_sleep_timer P
+blkgame.bg[BG_VIEW:16*VIEWS] W who looks into which chest: four places, too few for several players
+blkgame.bg[BG_BRUSH:12] P
+blkgame.bg[BG_BED:16] P
+_veh_ride P holds a pointer to the entity
+veh_pending P
+veh_links W
+veh_nlinks W
+veh_ticks W
+veh_near S
+_vil_ts P the open trade
+vil_title P
+_work_wv P
+wk[K_ANVONLY:12] P
+wk[K_SOUNDED:8] P
+cutrec S only used while the stonecutter's list is made
+cutsk P the stonecutter's list; made anew it would lose the choice
+patid P the loom's list, WV_LIST points to patname
+patname P
+anvname P the name typed at the anvil
+vitals.Lvst P S_BY holds pointers, but only during a hit
+itemuse.Liu[0:U_KIND] W four pointers to variables that change places themselves
+itemuse.Liu[U_KIND:U_SIZE-U_KIND] P
+combat.Lq[Q_LASTITEM:4] P
+combat.Llast P
+combat.Lfound S
+itement.Lite[I_XPDELAY:4] P
+itement.Lite[I_PRNG:32] P
+itement.Lite[I_CRNG:32] S pitches of picking up
+al_xp P
+al_pflags P
+al_players S filled in every tick
+al_ticks W
+sb_rec P what the scores of health, food and so on were last set to
+sb_has P
+gc_dead P
+gc_nar W with gc_ars: the player's are under 0, the entities' under their ids. _gc_turn changes his with the guest's, and the tags
+gc_tags W likewise
+gc_clocks W
+gc_text S
+gl_soul P Soul Speed; glide.s has no table for it yet
+gl_ids W ids looked up once
+_ent_g[G_NEXTID:4] W
+_ent_g[G_SEED:24] W seed, sequence and free records
+_ent_g[G_HASH:8192] W
+_ent_g[G_PFLAGS:4] P
+_lvl_main W
+_save_ws W
+_place_pos S
+bp_stk S
+bp_add S
+active W
+active_n W
+sub_tick W
+level.events W
+events_at W
+events_n W
+events_cap W
+tags_ready W
+pcache W
+ai_pool W
+spawn.Lctx W
+spawn.Lsv W
+ch_at H the chat of the host
+ch_n H
+ch_msgs H
+ai_g W tables and the random of the mobs
+bg_keeps W what broken shulker boxes held
+bg_nkeep W
+col S entities being collected
+got_ent S
+em_bekind W looked up once
+nraw W
+raws W
+_itement_uuid P whose thrown items are whose
+_sb_me P the name scores are kept under
+_ai_world W set before the entities tick
+ai_own W
+_spawn_env W set before spawning
+_sb_version W
+sb_tabs W the scoreboard
+sb_who S
+gc_nids S
+gc_nw S NBT made from a command's text
+gc_idnw S likewise, of one component by its number: until the next call
+srv_look W who looks into which container: the host and all guests in one list
+veh_titles W names of entity types, looked up once
+bg_hvon W
+_boss_hurt_time P LVL_TIME when a mob last hurt the player (boss.s)
+bo_bars P the boss bars this player sees
+bo_nbars P
+_ef_shown P the dragon's bar (endfight.s)
+_sculk_warn P the player's warden warning level (sculk.s)
+mv_ready W
+mv_tab W sounds by entity type, looked up once (soundev.s)
+sv_click S what was clicked and with what, within one use
+sv_lbook P the book of the open lectern
+_bg_by_hand S whether the last click counted for the empty hand, asked right after it
+player_nbt P the player's file as it was loaded: a pointer, _save_player_drop frees it (save.s)
+player_id P the guest's UUID, 0 the host (save.s)
+_port_cool P PortalCooldown (portal.s)
+pc_on P
+pc_in P
+pc_time P
+pc_entry P
+_ew_rest P ticks since the last sleep (entworld.s)
+_book_open P
+_book_filter P
+gc_attnv P the attributes of the player's file, with gc_attmem, a pointer: _gc_none frees it
+gc_attmem P
+raiders.rg[RG_HASPOS:24] P where Raid Omen was drunk up, and what the last tick saw of it
+animal_land_parrot.Lshoulders P the parrots: each has a pointer to its compound
+_vit_lastdeath P where the player last died, for the recovery compass; in serve.s srv_own, so not in _vit_seat as well
+animal_land_parrot.Lsince P
+dm P who hit the player last, and with what
+dm_own P
+gallop P
+em_leash W who holds whom on a lead, for the picture
+em_nleash W how many of these
+ride_ready W the table of mounts is filled, once
+spear.Lc S the stab in progress: filled anew by each
+_player_fx S player.s Lbase fills it anew (glide.s _move_fx) before anything reads it, in _player_tick and in a guest's _player_sense
+animal_land_parrot.Ljukebox W ids looked up once by name
+animal_land_parrot.Lmannequin W ids looked up once by name
+animal_land_parrot.Lparrot W ids looked up once by name
+animal_land_parrot.Lpattack W ids looked up once by name
+animal_land_parrot.Lpoison W ids looked up once by name
+animal_land_parrot.Lready W ids looked up once by name
+animal_land_parrot.Ls_ambient W ids looked up once by name
+animal_land_parrot.Ls_eat W ids looked up once by name
+animal_land_parrot.Ls_fly W ids looked up once by name
+animal_land_parrot.Lspeakid W ids looked up once by name
+animal_land_parrot.Lstand W ids looked up once by name
+animal_land_parrot.Lt_food W ids looked up once by name
+animal_land_parrot.Lt_leaves W ids looked up once by name
+animal_land_parrot.Lt_logs W ids looked up once by name
+animal_land_parrot.Lt_poison W ids looked up once by name
+gc_ars W likewise
+gc_ntags W likewise
+kn_ver W counts the changes of the recipe book's list, so a list made before is made again

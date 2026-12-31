@@ -1,0 +1,124 @@
+{
+"loot_table/t/fill": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "diamond", "modifier": [{"type": "set_count", "count": 16}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "emerald"}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "gold_ingot"}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "iron_ingot"}]}]},
+"loot_table/t/empty": {"type": "chest"},
+"loot_table/t/luck": {"pools": [{"rolls": 1, "bonus_rolls": 1, "entries": [{"type": "item", "name": "stick"}]}]},
+"loot_table/t/rolls": {"pools": [{"rolls": {"type": "uniform", "min": 1, "max": 3}, "bonus_rolls": {"type": "uniform", "min": 0, "max": 2},
+  "entries": [{"type": "item", "name": "stick"}]}]},
+"loot_table/t/rolls5": {"pools": [{"rolls": {"type": "uniform", "min": 1, "max": 5}, "entries": [{"type": "item", "name": "stick"}]}]},
+"loot_table/t/w1": {"pools": [{"rolls": 3, "entries": [{"type": "item", "name": "apple", "weight": 1, "quality": -1}, {"type": "item", "name": "bread"}]}]},
+"loot_table/t/w2": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "apple", "weight": 0, "quality": 2}]}]},
+"loot_table/t/w3": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "apple", "weight": 0}]}]},
+"loot_table/t/w4": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "apple", "weight": 0, "quality": 2}, {"type": "item", "name": "bread"}]}]},
+"loot_table/t/wbig": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick"}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "apple", "weight": 2147483647}, {"type": "item", "name": "bread", "weight": 2147483647}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "carrot"}]}]},
+"loot_table/t/ore": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "coal", "modifier": [
+  {"type": "apply_bonus", "enchantment": "fortune", "formula": "ore_drops"}]}]}]},
+"loot_table/t/uniform_bonus": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "redstone", "modifier": [
+  {"type": "apply_bonus", "enchantment": "fortune", "formula": "uniform_bonus_count", "parameters": {"bonusMultiplier": 2}}]}]}]},
+"loot_table/t/binomial_bonus": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "wheat_seeds", "modifier": [
+  {"type": "apply_bonus", "enchantment": "fortune", "formula": "binomial_with_bonus_count", "parameters": {"extra": 3, "probability": 1.0}}]}]}]},
+"loot_table/t/binomial_half": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "wheat_seeds", "modifier": [
+  {"type": "apply_bonus", "enchantment": "fortune", "formula": "binomial_with_bonus_count", "parameters": {"extra": 7, "probability": 0.57}}]}]}]},
+"loot_table/t/split": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "ender_pearl", "modifier": [{"type": "set_count", "count": 40}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "diamond_sword", "modifier": [{"type": "set_count", "count": 3}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "cobblestone", "modifier": [{"type": "set_count", "count": 130}]}]},
+  {"rolls": 1, "condition": [{"type": "random_chance", "chance": 0.5}], "entries": [{"type": "item", "name": "bone"}]}]},
+"loot_table/t/alternatives": {"pools": [{"rolls": 2, "entries": [{"type": "alternatives", "children": [
+  {"type": "item", "name": "stone", "condition": {"type": "match_tool", "predicate": {"predicates": {"minecraft:enchantments": [{"enchantments": "silk_touch", "levels": {"min": 1}}]}}}},
+  {"type": "item", "name": "flint", "condition": {"type": "random_chance", "chance": 0.3}},
+  {"type": "sequence", "children": [
+    {"type": "item", "name": "gravel", "condition": {"type": "survives_explosion"}},
+    {"type": "item", "name": "sand", "condition": {"type": "random_chance", "chance": 0.5}},
+    {"type": "item", "name": "clay_ball", "weight": 5}]},
+  {"type": "item", "name": "dirt"}]}]}]},
+"loot_table/t/group": {"pools": [{"rolls": 3, "entries": [
+  {"type": "group", "children": [
+    {"type": "item", "name": "gravel", "condition": {"type": "random_chance", "chance": 0.5}},
+    {"type": "empty", "weight": 2},
+    {"type": "item", "name": "sand", "weight": 3, "quality": 1}]},
+  {"type": "item", "name": "dirt", "weight": 4, "quality": -2}]}]},
+"loot_table/t/sums": {"pools": [{"rolls": {"type": "binomial", "n": 6, "p": 0.4}, "entries": [
+  {"type": "item", "name": "bone", "modifier": [
+    {"type": "set_count", "count": {"type": "uniform", "min": 2, "max": 9}},
+    {"type": "set_count", "count": {"type": "uniform", "min": -6, "max": 1}, "add": true},
+    {"type": "limit_count", "limit": {"min": 1, "max": 7}}]},
+  {"type": "item", "name": "coal", "modifier": {"type": "limit_count", "limit": {"max": 0}}},
+  {"type": "item", "name": "charcoal", "modifier": [{"type": "set_count", "count": 0}, {"type": "limit_count", "limit": {"min": 3}}]}]}]},
+"loot_table/t/looting": {"pools": [{"rolls": 1, "condition": [{"type": "killed_by_player"},
+    {"type": "random_chance_with_enchanted_bonus", "enchantment": "looting", "unenchanted_chance": 0.25,
+     "enchanted_chance": {"type": "linear", "base": 0.4, "per_level_above_first": 0.1}}],
+  "entries": [{"type": "item", "name": "bone", "modifier": [
+    {"type": "enchanted_count_increase", "enchantment": "looting", "count": {"type": "uniform", "min": 0, "max": 3}, "limit": 8}]}]}]},
+"loot_table/t/nested": {"modifier": [{"type": "set_count", "count": 1, "add": true}], "pools": [{"rolls": 2,
+  "modifier": [{"type": "set_count", "count": {"type": "uniform", "min": 0, "max": 2}, "add": true}],
+  "entries": [{"type": "loot_table", "value": "t/rolls", "modifier": [{"type": "set_count", "count": {"type": "uniform", "min": 1, "max": 4}, "add": true}]},
+    {"type": "loot_table", "value": {"pools": [{"rolls": 1, "entries": [{"type": "item", "name": "apple"}, {"type": "item", "name": "bread"}]},
+      {"rolls": 1, "entries": [{"type": "loot_table", "value": "t/nested"}, {"type": "loot_table", "value": "t/loop_a"}]}]}}]}]},
+"loot_table/t/loop_a": {"pools": [{"rolls": 2, "entries": [{"type": "loot_table", "value": "t/loop_b"}, {"type": "item", "name": "stick"}]}]},
+"loot_table/t/loop_b": {"pools": [{"rolls": 2, "entries": [{"type": "loot_table", "value": "t/loop_a"}, {"type": "item", "name": "flint"}]}]},
+"tags/item/t/three": {"values": ["apple", "minecraft:bread", "carrot"]},
+"tags/item/t/none": {"values": []},
+"loot_table/t/tags": {"pools": [
+  {"rolls": 2, "entries": [{"type": "tag", "items": "#t/three", "expand": true, "modifier": {"type": "set_count", "count": {"type": "uniform", "min": 1, "max": 6}}},
+    {"type": "item", "name": "stick", "weight": 2}, {"type": "tag", "items": "#t/none", "expand": true}]},
+  {"rolls": 1, "entries": [{"type": "tag", "items": "#t/three", "expand": false, "modifier": {"type": "set_count", "count": {"type": "uniform", "min": 1, "max": 6}}}]},
+  {"rolls": 1, "entries": [{"type": "tag", "items": "#t/three"}, {"type": "tag", "items": "#t/none"}]}]},
+"loot_table/t/decay": {"modifier": [{"type": "explosion_decay"}], "pools": [{"rolls": 1, "entries": [
+  {"type": "item", "name": "egg", "modifier": [{"type": "set_count", "count": 12}]}]}]},
+"loot_table/t/smelt": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "beef", "modifier": [{"type": "set_count", "count": {"type": "uniform", "min": 1, "max": 3}},
+    {"type": "furnace_smelt", "condition": {"type": "entity_properties", "entity": "this", "predicate": {"flags": {"is_on_fire": true}}}}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "raw_iron", "modifier": [{"type": "set_count", "count": 90}, {"type": "furnace_smelt"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "furnace_smelt"}]}]}]},
+"loot_table/t/damage": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "iron_sword", "modifier": [{"type": "set_damage", "damage": {"type": "uniform", "min": 0.2, "max": 0.9}}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "iron_sword", "modifier": [{"type": "set_damage", "damage": 0.25}, {"type": "set_damage", "damage": {"type": "uniform", "min": 0.0, "max": 0.5}, "add": true}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "set_damage", "damage": {"type": "uniform", "min": 0.2, "max": 0.9}}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "bow", "modifier": [{"type": "set_damage", "damage": 1.5}]}]}]},
+"loot_table/t/ench_random": {"pools": [
+  {"rolls": 2, "entries": [{"type": "item", "name": "diamond_sword", "modifier": [{"type": "enchant_randomly"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "book", "modifier": [{"type": "set_count", "count": 5}, {"type": "enchant_randomly", "options": "#on_random_loot"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "enchant_randomly"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "enchant_randomly", "options": ["knockback", "sharpness"], "only_compatible": false}, {"type": "enchant_randomly", "options": ["knockback", "sharpness"], "only_compatible": false}]}]}]},
+"loot_table/t/ench_levels": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "diamond_sword", "modifier": [{"type": "enchant_with_levels", "levels": 30}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "golden_chestplate", "modifier": [{"type": "enchant_with_levels", "levels": {"type": "uniform", "min": 5, "max": 60}, "options": "#on_random_loot"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "book", "modifier": [{"type": "enchant_with_levels", "levels": 39, "options": "#on_random_loot"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "enchant_with_levels", "levels": 30}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "fishing_rod", "modifier": [{"type": "enchant_with_levels", "levels": {"type": "uniform", "min": 1, "max": 3}}]}]}]},
+"loot_table/t/set_ench": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "book", "modifier": [{"type": "set_enchantments", "enchantments": {"mending": 1, "sharpness": {"type": "uniform", "min": 0, "max": 5}}}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "iron_sword", "modifier": [{"type": "set_enchantments", "enchantments": {"sharpness": 2}},
+    {"type": "set_enchantments", "add": true, "enchantments": {"sharpness": {"type": "uniform", "min": -3, "max": 3}, "looting": 300}}]}]}]},
+"loot_table/t/comps": {"pools": [
+  {"rolls": 1, "entries": [{"type": "item", "name": "suspicious_stew", "modifier": [{"type": "set_stew_effect", "effects": [
+    {"type": "night_vision", "duration": {"type": "uniform", "min": 7, "max": 10}}, {"type": "saturation", "duration": 3}, {"type": "blindness", "duration": 8}]}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "goat_horn", "modifier": [{"type": "set_instrument", "options": ["ponder_goat_horn", "sing_goat_horn"]}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "ominous_bottle", "modifier": [{"type": "set_ominous_bottle_amplifier", "amplifier": {"type": "uniform", "min": 0, "max": 6}}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "potion", "modifier": [{"type": "set_potion", "id": "swiftness"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "set_name", "name": {"text": "Twig"}}, {"type": "set_name", "target": "item_name", "name": "Branch"}]}]},
+  {"rolls": 1, "entries": [{"type": "item", "name": "stick", "modifier": [{"type": "discard"}, {"type": "set_count", "count": 4}]}]}]},
+"loot_table/t/map": {"pools": [{"rolls": 1, "entries": [
+  {"type": "item", "name": "map", "modifier": [
+    {"type": "exploration_map", "destination": "#t/shops", "decoration": "red_x", "zoom": 1, "search_radius": 9, "skip_existing_chunks": false},
+    {"type": "filtered", "item_filter": {"predicates": {"minecraft:map_id": {}}}, "on_pass": [{"type": "set_name", "target": "item_name", "name": "Found"}], "on_fail": [{"type": "discard"}]}]}]}]},
+"loot_table/t/conditions": {"pools": [
+  {"rolls": 1, "condition": {"type": "random_chance", "chance": {"type": "uniform", "min": 0.1, "max": 0.9}}, "entries": [{"type": "item", "name": "apple"}]},
+  {"rolls": 1, "condition": {"type": "table_bonus", "enchantment": "fortune", "chances": [0.2, 0.4, 0.6]}, "entries": [{"type": "item", "name": "bread"}]},
+  {"rolls": 1, "condition": {"type": "any_of", "terms": [{"type": "random_chance", "chance": 0.3}, {"type": "inverted", "term": {"type": "random_chance", "chance": 0.6}}]}, "entries": [{"type": "item", "name": "carrot"}]},
+  {"rolls": 1, "condition": [{"type": "location_check", "predicate": {"biomes": ["jungle", "desert"]}}, {"type": "survives_explosion"}], "entries": [{"type": "item", "name": "cookie"}]},
+  {"rolls": 1, "condition": {"type": "damage_source_properties", "predicate": {"tags": [{"id": "is_player_attack", "expected": true}, {"id": "is_fire", "expected": false}], "source_entity": {"entity_type": "player"}}}, "entries": [{"type": "item", "name": "bone"}]},
+  {"rolls": 1, "condition": {"type": "damage_source_properties", "predicate": {"source_entity": {"entity_type": "frog", "components": {"frog/variant": "warm"}}}}, "entries": [{"type": "item", "name": "slime_ball"}]},
+  {"rolls": 1, "condition": {"type": "entity_properties", "entity": "this", "predicate": {"vehicle": {"entity_type": "chicken"}, "flags": {"is_baby": true}, "type_specific/cube_mob": {"size": {"max": 1}},
+    "type_specific/raider": {"is_captain": true}, "type_specific/sheep": {"sheared": true}, "components": {"sheep/color": "red"}}}, "entries": [{"type": "item", "name": "feather"}]},
+  {"rolls": 1, "condition": {"type": "entity_properties", "entity": "attacker", "predicate": {"equipment": {"mainhand": {"predicates": {"minecraft:enchantments": [{"enchantments": ["looting", "smite"], "levels": {"min": 2, "max": 3}}]}}}}}, "entries": [{"type": "item", "name": "string"}]},
+  {"rolls": 1, "condition": {"type": "entity_properties", "entity": "this", "predicate": {"type_specific/fishing_hook": {"in_open_water": true}}}, "entries": [{"type": "item", "name": "cod"}]}]},
+"loot_table/t/sequence": {"random_sequence": "t/own", "pools": [{"rolls": {"type": "uniform", "min": 1, "max": 60}, "entries": [{"type": "item", "name": "stick"}]}]}
+}

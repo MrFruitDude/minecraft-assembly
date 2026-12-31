@@ -1,0 +1,364 @@
+{
+ "items": [
+  "minecraft:air",
+  "minecraft:stone",
+  "minecraft:diamond",
+  "minecraft:diamond_sword",
+  "minecraft:oak_log",
+  "minecraft:oak_planks"
+ ],
+ "item_tags": [
+  "minecraft:logs",
+  "minecraft:planks"
+ ],
+ "block_tags": [
+  "minecraft:logs"
+ ],
+ "blocks": {
+  "minecraft:air": [],
+  "minecraft:stone": [],
+  "minecraft:dirt": [],
+  "minecraft:oak_stairs": [
+   [
+    "facing",
+    [
+     "north",
+     "south",
+     "west",
+     "east"
+    ]
+   ],
+   [
+    "half",
+    [
+     "top",
+     "bottom"
+    ]
+   ],
+   [
+    "waterlogged",
+    [
+     "true",
+     "false"
+    ]
+   ]
+  ],
+  "minecraft:chest": [
+   [
+    "facing",
+    [
+     "north",
+     "south",
+     "west",
+     "east"
+    ]
+   ]
+  ],
+  "minecraft:oak_log": [
+   [
+    "axis",
+    [
+     "x",
+     "y",
+     "z"
+    ]
+   ]
+  ],
+  "minecraft:redstone_wire": [
+   [
+    "north",
+    [
+     "up",
+     "side",
+     "none"
+    ]
+   ]
+  ],
+  "minecraft:sculk_sensor": [
+   [
+    "power",
+    [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   ]
+  ],
+  "minecraft:cake": [
+   [
+    "bites",
+    [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   ]
+  ]
+ },
+ "block_entities": [
+  "minecraft:chest",
+  "minecraft:sculk_sensor"
+ ],
+ "block_tag_members": {
+  "minecraft:logs": [
+   "minecraft:oak_log"
+  ]
+ },
+ "summonable": [
+  "minecraft:pig",
+  "minecraft:zombie",
+  "minecraft:skeleton",
+  "minecraft:item",
+  "minecraft:cow"
+ ],
+ "entity_types": [
+  "minecraft:pig",
+  "minecraft:player",
+  "minecraft:zombie",
+  "minecraft:skeleton",
+  "minecraft:item",
+  "minecraft:cow"
+ ],
+ "effects": [
+  "minecraft:speed",
+  "minecraft:slowness",
+  "minecraft:instant_health"
+ ],
+ "attributes": [
+  "minecraft:max_health",
+  "minecraft:scale"
+ ],
+ "sounds": [
+  "minecraft:block.stone.break",
+  "minecraft:entity.pig.ambient",
+  "minecraft:ui.button.click"
+ ],
+ "enchantments": [
+  "minecraft:sharpness",
+  "minecraft:mending"
+ ],
+ "structures": [
+  "minecraft:village_plains",
+  "minecraft:mineshaft"
+ ],
+ "biomes": [
+  "minecraft:desert",
+  "minecraft:plains",
+  "minecraft:ocean"
+ ],
+ "damage_types": [
+  "minecraft:generic",
+  "minecraft:fall",
+  "minecraft:magic"
+ ],
+ "clocks": [
+  "minecraft:overworld",
+  "minecraft:the_end"
+ ],
+ "timelines": [
+  "minecraft:day",
+  "minecraft:moon"
+ ],
+ "dimensions": [
+  "minecraft:overworld",
+  "minecraft:the_nether",
+  "minecraft:the_end"
+ ],
+ "players": [
+  "Player"
+ ],
+ "selected_entities": [],
+ "teams": [],
+ "objectives": [],
+ "tracked": [],
+ "by_registry": {
+  "minecraft:block": {
+   "ids": [
+    "minecraft:air",
+    "minecraft:stone",
+    "minecraft:dirt",
+    "minecraft:oak_stairs",
+    "minecraft:chest",
+    "minecraft:oak_log",
+    "minecraft:redstone_wire",
+    "minecraft:sculk_sensor",
+    "minecraft:cake"
+   ],
+   "tags": [
+    "minecraft:logs"
+   ]
+  },
+  "minecraft:item": {
+   "ids": [
+    "minecraft:air",
+    "minecraft:stone",
+    "minecraft:diamond",
+    "minecraft:diamond_sword",
+    "minecraft:oak_log",
+    "minecraft:oak_planks"
+   ],
+   "tags": [
+    "minecraft:logs",
+    "minecraft:planks"
+   ]
+  },
+  "minecraft:entity_type": {
+   "ids": [
+    "minecraft:pig",
+    "minecraft:player",
+    "minecraft:zombie",
+    "minecraft:skeleton",
+    "minecraft:item",
+    "minecraft:cow"
+   ],
+   "tags": [
+    "minecraft:skeletons"
+   ]
+  },
+  "minecraft:mob_effect": {
+   "ids": [
+    "minecraft:speed",
+    "minecraft:slowness",
+    "minecraft:instant_health"
+   ],
+   "tags": []
+  },
+  "minecraft:enchantment": {
+   "ids": [
+    "minecraft:sharpness",
+    "minecraft:mending"
+   ],
+   "tags": []
+  },
+  "minecraft:worldgen/biome": {
+   "ids": [
+    "minecraft:desert",
+    "minecraft:plains",
+    "minecraft:ocean"
+   ],
+   "tags": [
+    "minecraft:is_ocean"
+   ]
+  },
+  "minecraft:worldgen/structure": {
+   "ids": [
+    "minecraft:village_plains",
+    "minecraft:mineshaft"
+   ],
+   "tags": [
+    "minecraft:village"
+   ]
+  },
+  "minecraft:point_of_interest_type": {
+   "ids": [
+    "minecraft:home"
+   ],
+   "tags": []
+  },
+  "minecraft:damage_type": {
+   "ids": [
+    "minecraft:generic",
+    "minecraft:fall",
+    "minecraft:magic"
+   ],
+   "tags": []
+  },
+  "minecraft:attribute": {
+   "ids": [
+    "minecraft:max_health",
+    "minecraft:scale"
+   ],
+   "tags": []
+  },
+  "minecraft:world_clock": {
+   "ids": [
+    "minecraft:overworld",
+    "minecraft:the_end"
+   ],
+   "tags": []
+  },
+  "minecraft:timeline": {
+   "ids": [
+    "minecraft:day",
+    "minecraft:moon"
+   ],
+   "tags": []
+  },
+  "minecraft:sound_event": {
+   "ids": [
+    "minecraft:block.stone.break",
+    "minecraft:entity.pig.ambient",
+    "minecraft:ui.button.click"
+   ],
+   "tags": []
+  },
+  "minecraft:loot_table": {
+   "ids": [
+    "minecraft:chests/simple_dungeon",
+    "minecraft:chests/x",
+    "minecraft:gameplay/fishing"
+   ],
+   "tags": []
+  },
+  "minecraft:item_modifier": {
+   "ids": [
+    "a:b"
+   ],
+   "tags": []
+  },
+  "minecraft:predicate": {
+   "ids": [
+    "a:b"
+   ],
+   "tags": []
+  },
+  "minecraft:slot_source": {
+   "ids": [
+    "a:b"
+   ],
+   "tags": []
+  },
+  "minecraft:particle_type": {
+   "ids": [
+    "minecraft:flame",
+    "minecraft:dust",
+    "minecraft:block"
+   ],
+   "tags": []
+  },
+  "minecraft:data_component_type": {
+   "ids": [
+    "minecraft:damage",
+    "minecraft:max_damage",
+    "minecraft:custom_name",
+    "minecraft:custom_data",
+    "minecraft:lore",
+    "minecraft:unbreakable"
+   ],
+   "tags": []
+  },
+  "minecraft:data_component_predicate_type": {
+   "ids": [
+    "minecraft:damage",
+    "minecraft:custom_data"
+   ],
+   "tags": []
+  }
+ },
+ "templates": [],
+ "persistent_components": [
+  "minecraft:damage",
+  "minecraft:max_damage",
+  "minecraft:custom_name",
+  "minecraft:custom_data",
+  "minecraft:lore",
+  "minecraft:unbreakable"
+ ],
+ "learnable_recipes": [],
+ "clock_time_markers": {},
+ "advancement_criteria": {},
+ "datapacks_selected": [],
+ "datapacks_enableable": []
+}

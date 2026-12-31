@@ -1,0 +1,1017 @@
+kill
+kill Player
+kill @s
+kill @a
+kill @e
+kill @p
+kill @r
+kill @n
+kill some_name
+kill 00000000-0000-0000-0000-000000000001
+kill @a[distance=..5]
+kill @e[distance=1..5]
+kill @e[distance=2]
+kill @e[type=minecraft:pig,limit=1,sort=nearest]
+kill @e[type=!zombie]
+kill @e[type=#minecraft:skeletons]
+kill @e[tag=a,tag=!b]
+kill @e[tag=]
+kill @e[tag=!]
+kill @e[team=red]
+kill @e[team=!red]
+kill @e[team=]
+kill @e[scores={kills=1..}]
+kill @e[scores={kills=1,health=..5}]
+kill @e[nbt={Invulnerable:1b}]
+kill @e[nbt=!{Invulnerable:1b}]
+kill @e[x=1,y=2,z=3,dx=4,dy=5,dz=6]
+kill @e[x=1.5]
+kill @e[level=5..10]
+kill @e[level=3]
+kill @a[gamemode=survival]
+kill @a[gamemode=!creative]
+kill @e[name="Bob"]
+kill @e[name=Bob]
+kill @e[name=!Bob]
+kill @e[name=]
+kill @e[advancements={minecraft:story/root=true}]
+kill @e[advancements={minecraft:story/root={a=true}}]
+kill @e[advancements={nope=true}]
+kill @e[predicate=minecraft:foo]
+kill @e[predicate=!minecraft:foo]
+kill @e[predicate=]
+kill @e[x_rotation=..0]
+kill @e[y_rotation=90..180]
+kill @e[x_rotation=0]
+kill @e[limit=3]
+kill @e[sort=random]
+kill @e[sort=furthest]
+kill @e[sort=arbitrary]
+kill @e[type=player]
+kill @a[type=player]
+kill @e[distance=..5,limit=1]
+kill @e[ ]
+kill @e[]
+kill @e[ type = pig ]
+kill @e[type=pig , limit=2]
+kill @e[type=pig,]
+kill @a[ name = "x" ]
+kill @a[scores={}]
+kill @a[advancements={}]
+kill @e[nbt={}]
+kill @e[nbt={a:1,b:[1,2]}]
+kill @s[type=pig]
+kill @e[type=!pig,type=!cow]
+kill @p[type=zombie]
+kill @e[type=#nope]
+kill 00000000-0000-0000-0000-00000000000
+kill "Bob"
+kill @x
+kill @E
+kill @[
+kill @
+kill @e[
+kill @e[type=pig
+kill @s[
+kill @e[type=pig limit=1]
+kill @e[distance=1..a]
+kill @e[tag=a b]
+kill @e[predicate=Bad]
+kill @e[x=1x]
+kill @e[distance=-1]
+kill @e[distance=..-1]
+kill @e[level=-1..]
+kill @e[unknown=1]
+kill @e[=1]
+kill @e[,]
+kill @e["a b"=1]
+kill @e[type=pig,foo]
+kill @e[team]
+kill @e[tag]
+kill @e[limit]
+kill @e[ type ]
+kill @e[limit=0]
+kill @e[limit=-1]
+kill @a[limit=0]
+kill @e[type=minecraft:nope]
+kill @e[type=nope]
+kill @e[type=Bad]
+kill @e[type="pig"]
+kill @e[type=!nope]
+kill @e[sort=bad]
+kill @e[sort=]
+kill @e[gamemode=bad]
+kill @e[gamemode=]
+kill @e[gamemode=!bad]
+kill @e[type=pig,type=!pig]
+kill @e[type=!pig,type=pig]
+kill @e[type=pig,type=cow]
+kill @e[x=1,x=2]
+kill @e[limit=1,limit=2]
+kill @s[limit=1]
+kill @s[sort=nearest]
+kill @e[distance=..5,distance=1..]
+kill @e[sort=nearest,sort=random]
+kill @e[gamemode=survival,gamemode=creative]
+kill @e[name=a,name=b]
+kill @e[name=!a,name=b]
+kill @e[scores={},scores={}]
+kill @e[team=!a,team=b]
+kill @e[dx=1,dx=1]
+kill @e[limit=a]
+kill @e[limit=]
+kill @e[x=]
+kill @e[x=a]
+kill @e[dx=a]
+kill @e[scores={a=}]
+kill @e[scores={a=x}]
+kill @e[level=a]
+kill @e[level=..]
+kill @e[distance=..]
+kill @e[x_rotation=a]
+kill @e[distance=
+kill @e[level=5..1]
+kill @e[distance=2..1.5]
+kill @e[level=1.5]
+kill @e[distance=1.5.5]
+kill @e[x=1.2.3]
+kill @e[scores={a}]
+kill @e[scores={a=1
+kill @e[scores=1]
+kill @e[advancements={a}]
+kill @e[advancements=
+kill @e[advancements={a=}]
+kill @e[advancements={minecraft:story/root=maybe}]
+kill @e[advancements={a={b=no}}]
+kill @e[name="x]
+kill "Bob
+kill 'Bob"
+kill "a\n"
+kill @e[nbt=1]
+kill @e[nbt="x"]
+kill @e[nbt={
+kill @e[type=pig,]x
+kill @e[type=pig]x
+kill @s]
+kill @e{}
+kill Player!
+kill @e [type=pig]
+kill Bad Name
+kill @s  
+kill @s 
+kill 
+kill abcdefghijklmnopq
+kill é
+kill 00000000-0000-0000-0000-00000000000g
+kill ""
+kill !
+gamemode creative @e
+title @e clear
+give @n stone
+msg @e hi
+gamemode creative @e[type=pig]
+experience query @a levels
+damage @e 1
+attribute @a scale get
+damage @a[limit=2] 1
+gamemode creative
+gamemode creative @s
+gamemode survival @a
+gamemode adventure Player
+gamemode spectator @e[type=player]
+gamemode creative @e[level=5]
+gamemode creative @a[limit=1]
+gamemode creatve
+gamemode x
+gamemode Survival
+gamemode 0
+gamemode "creative"
+
+ 
+nope
+Help
+raid check
+he
+/help
+give
+gamemode
+give @s
+setblock 0 0 0
+execute
+execute as @a
+execute run
+execute as @a run
+tellraw @a
+title @a title
+say
+effect give @s
+time set
+fill 0 0 0 1 1 1
+é
+help 
+give 
+give @s stone 1 x
+execute foo
+execute run nope
+execute on nope run say x
+difficulty nope
+difficulty 1
+title @a nope
+list nope
+weather nope
+experience query @s nope
+gamerule nope
+gamerule keepInventory
+fill 0 0 0 1 1 1 stone nope
+setblock 0 0 0 stone nope
+execute if blocks 0 0 0 1 1 1 2 2 2 nope run say x
+seed 1
+execute if score @s kills foo
+execute as @a gamemode creative
+item foo
+locate nope
+time nope
+tag @s nope
+clone 0 0 0 1 1 1 2 2 2 nope
+loot give @s nope
+execute store nope
+scoreboard objectives add a foo
+scoreboard objectives setdisplay sidebar.team.pink
+team modify t color pink
+scoreboard players add a o -1
+scoreboard players get @a o
+scoreboard players operation a o ?? b p
+team modify t collisionRule nope
+trigger o nope
+tp @e[
+xp nope
+help
+help give
+help execute run
+give @s stone
+give @s minecraft:stone 100000
+give @a[distance=..5] diamond 1
+give @s stone[]
+give @s diamond_sword[damage=5]
+give @s stone[minecraft:custom_name="x"]
+give @s stone[!damage] 2
+give @s diamond_sword[damage=5,max_damage=10]
+give @s stone[!damage,!max_damage]
+give @s stone[ damage = 5 ]
+give @s stone[custom_data={a:1}]
+give @s stone[damage=5,]
+give @s stone[lore=["a","b"]]
+give @s stone[unbreakable={}]
+give @s minecraft:stone 0
+effect give @s speed 0
+effect give @s speed -1
+enchant @s sharpness -1
+experience set @s -5
+clear @s stone -1
+effect give @s speed 0x10
+item replace entity @s hotbar.0 with stone 0
+particle flame ~ ~ ~ 0 0 0 0 -1
+effect give @s speed 1000000 256
+effect give @s speed 1000001
+item replace entity @s hotbar.0 with stone 100
+effect give @s speed infinite 256
+enchant @s sharpness abc
+enchant @s sharpness +
+give @s stone x
+setblock a b c stone
+setblock ~ a ~ stone
+setblock +1 2 3 stone
+execute if data entity @s foo[a]
+enchant @s sharpness 1.5
+enchant @s sharpness 99999999999
+enchant @s sharpness --1
+enchant @s sharpness -
+enchant @s sharpness 2147483648
+enchant @s sharpness 1-1
+setblock 99999999999 0 0 stone
+setblock - 0 0 stone
+setblock 1.5 2 3 stone
+setblock .5 1 1 stone
+execute if data entity @s foo[1.5]
+execute if data entity @s foo[-]
+execute if score @s kills matches 1.5
+execute if score @s kills matches 1...5
+execute if score @s kills matches 99999999999
+execute if score @s kills matches 1..99999999999
+execute if score @s kills matches -
+enchant @s sharpness 1e3
+enchant @s sharpness 0x10
+attribute @s scale base set 1e
+attribute @s scale base set 1,5
+summon pig 0 0 0x
+give @s stone]
+give @s stone{a:1}
+setblock 0 0 0 oak_stairs[facing=north]x
+setblock 0 0 0 oak_stairs]
+execute if score @s kills matches 1..5..6
+locate biome plains$
+setblock 0 0 0 stone{}x
+execute if entity @srun
+enchant @s sharpness
+enchant @s minecraft:sharpness 2
+enchant @e mending 0
+attribute @s scale base set 1
+attribute @s scale base set .5
+attribute @s scale base set 5.
+attribute @s minecraft:max_health base set -2.25
+attribute @s scale get
+attribute @s scale get 2
+attribute @s scale base get 0.1
+attribute @s scale base reset
+attribute @s scale modifier add a:b 1 add_value
+attribute @s scale modifier add b 1.5 add_multiplied_base
+attribute @s scale modifier add b 1.5 add_multiplied_total
+attribute @s scale modifier remove a:b
+attribute @s scale modifier value get a:b 3
+attribute @s scale base set abc
+attribute @s scale base set NaN
+attribute @s scale base set infinity
+attribute @s scale base set +
+summon pig a b c
+summon pig ~a ~ ~
+summon pig NaN 0 0
+setblock ~a ~ ~ stone
+setblock ~ ~ ~x stone
+setworldspawn 0 0 0 a b
+setworldspawn 0 0 0 ~ a
+weather rain abc
+weather rain d
+attribute @s scale base set 1.2.3
+attribute @s scale base set -
+attribute @s scale base set .
+attribute @s scale base set --1
+summon pig 1.2.3 0 0
+summon pig ~- 0 0
+setblock ~- ~ ~ stone
+weather rain 1.5.5s
+weather rain .d
+damage @s -1
+playsound ui.button.click master @s ~ ~ ~ -1
+time rate 0
+playsound ui.button.click master @s ~ ~ ~ 1 3
+playsound ui.button.click master @s ~ ~ ~ 1 1 1.5
+time rate 2000
+damage @s x
+time rate x
+effect give @s speed 1 1 maybe
+effect give @s speed 1 1 TRUE
+effect give @s speed 1 1 1
+effect give @s speed 1 1 tru
+gamerule keep_inventory 5
+gamerule keep_inventory truee
+gamerule keep_inventory
+gamerule keep_inventory true
+gamerule minecraft:keep_inventory false
+gamerule max_command_sequence_length 5
+effect give @s minecraft:speed
+effect give @s speed 10 1 true
+effect give @s speed infinite
+effect give @s speed infinite 2 false
+effect give @s speed 1000000 255
+effect clear
+effect clear @s
+effect clear @s speed
+setblock 0 64 0 stone
+setblock ~ ~ ~ stone
+setblock ~1 ~-2 ~3 stone
+setblock ^ ^ ^1 stone
+setblock ~.5 ~ ~ stone
+setblock -1 -2 -3 stone
+setblock ~1.5 ~ ~ stone
+setblock ^1.5 ^ ^ stone
+setblock 0 64
+setblock ~ ~
+setblock 1 2
+setblock ^1 ^2
+setblock 1e2 2 3 stone
+summon pig 1 2
+summon pig 1.5 2
+summon pig 1e3 0 0
+setblock ^
+setblock 1x 2 3
+setblock ^ ^ 1 stone
+setblock ~1 ^2 3 stone
+setblock ^ ~ ^ stone
+setblock 1 2 ^ stone
+summon pig ^ ~ ~
+summon pig 1 2 ^
+setworldspawn 0 0 0 ^ ^
+setworldspawn 0 0 0 1 ^
+setblock 1 2 
+summon pig 1 2 
+setblock ^1 ^2 
+setworldspawn 0 0 0 0 
+setworldspawn 0 0 0 0
+spawnpoint @s 0 0 0 90
+summon pig
+summon pig ~ ~ ~
+summon pig 1.5 2.5 -3.5
+summon pig ^1 ^ ^-2
+summon pig .5 .5 .5
+summon pig ~0.5 ~ ~
+summon pig -0 0 0
+summon pig ~ ~ ~ {NoAI:1b}
+summon minecraft:player
+summon item ~ ~ ~ {Item:{id:"minecraft:stone",count:1}}
+setworldspawn
+setworldspawn 0 0 0
+setworldspawn 0 0 0 90 0
+setworldspawn 0 0 0 90 -45
+setworldspawn 0 0 0 ~10 ~-5
+setworldspawn 0 0 0 -180 180
+spawnpoint
+spawnpoint @s
+spawnpoint @s 0 0 0
+spawnpoint @s ~ ~ ~ ~ ~
+setworldspawn 0 0 0 1 2 3
+weather rain 1 s
+weather clear
+weather rain 10
+weather thunder 5t
+weather clear 1d
+worldborder set 100 5s
+worldborder add -10
+worldborder center 5 5
+worldborder damage amount 1
+worldborder warning time 10s
+worldborder get
+worldborder warning distance -1
+worldborder set 59999969
+worldborder center 5
+worldborder center 5 
+worldborder center ^5
+worldborder center ^5 5
+worldborder center 5 ^5
+weather rain 0.5d
+weather rain 2.5s
+weather rain 0.5t
+weather rain 1.5t
+weather rain 1x
+weather rain 1e
+weather rain 1e2
+weather rain 1D
+weather rain -1
+weather rain -1t
+weather rain 0.4t
+weather rain 0
+weather rain 0d
+title @a times -1
+weather rain 99999999999
+weather rain 2147483648
+weather rain 100000d
+time set 1000
+time set 1d
+time set 1s
+time of overworld set 5
+time set day
+time set noon
+time set minecraft:day
+time add 1
+time add 1d
+time add -5
+time pause
+time of minecraft:the_end pause
+time resume
+time rate 2.5
+time query time
+time query day
+time query day repetition
+time query gametime
+summon minecraft:nope
+enchant @s nope
+effect give @s nope
+effect clear @s nope
+locate biome minecraft:nope
+locate structure nope
+damage @s 1 nope
+attribute @s nope get
+summon Pig
+time query daytime
+time of nope pause
+locate poi nope
+execute summon nope run say x
+locate structure #minecraft:nope
+effect clear @s #nope
+locate biome #
+summon a:b:c
+playsound a:b:c
+locate structure a:b:c
+locate structure minecraft:village_plains
+locate structure #minecraft:village
+locate biome plains
+locate biome #minecraft:is_ocean
+locate poi minecraft:home
+damage @s 1
+damage @s 2.5 fall
+damage @s 1 minecraft:magic at 0 0 0
+damage @s 1 fall by @p
+damage @s 1 fall by @p from @s
+setblock 0 0 0 minecraft:stone
+setblock 0 0 0 oak_stairs[facing=north]
+setblock 0 0 0 oak_stairs[facing=north,half=top]
+setblock 0 0 0 chest{Items:[]}
+setblock 0 0 0 stone{}
+setblock 0 0 0 oak_stairs[]
+setblock 0 0 0 oak_stairs[ ]
+setblock 0 0 0 oak_stairs[ facing = north ]
+setblock 0 0 0 chest[facing=west]{Items:[]}
+setblock 0 0 0 oak_stairs[waterlogged=true]
+setblock 0 0 0 oak_stairs[facing=north,]
+setblock 0 0 0 sculk_sensor[power=3]
+setblock 0 0 0 cake[bites=0]
+setblock 0 0 0 cake[bites="1"]
+setblock 0 0 0 stone destroy
+setblock 0 0 0 stone keep
+setblock 0 0 0 stone replace
+setblock 0 0 0 stone strict
+setblock 0 0 0 oak_stairs[facing=north]{a:1}
+setblock 0 0 0 minecraft:nope
+setblock 0 0 0 Minecraft:stone
+setblock 0 0 0 !
+setblock 0 0 0 oak_stairs[
+setblock 0 0 0 oak_stairs[facing=north
+setblock 0 0 0 oak_stairs[facing=north half=top]
+setblock 0 0 0 oak_stairs[facing=north}
+setblock 0 0 0 oak_stairs[facing=up]
+setblock 0 0 0 oak_stairs[facing=]
+setblock 0 0 0 oak_stairs[facing=North]
+setblock 0 0 0 cake[bites=99]
+setblock 0 0 0 cake[bites=x]
+setblock 0 0 0 oak_stairs[nope=1]
+setblock 0 0 0 oak_stairs[=north]
+setblock 0 0 0 stone[a=b]
+setblock 0 0 0 oak_stairs[facing]
+setblock 0 0 0 oak_stairs[facing ]
+setblock 0 0 0 oak_stairs[facing=north,facing=south]
+setblock 0 0 0 #minecraft:logs
+setblock 0 0 0 chest{
+fill 0 0 0 1 1 1 stone
+fill 0 0 0 1 1 1 stone outline
+fill 0 0 0 1 1 1 stone hollow
+fill 0 0 0 1 1 1 stone destroy
+fill 0 0 0 1 1 1 stone strict
+fill 0 0 0 1 1 1 stone keep
+fill 0 0 0 1 1 1 stone replace
+fill 0 0 0 1 1 1 stone replace dirt
+fill 0 0 0 1 1 1 stone replace dirt hollow
+fill 0 0 0 1 1 1 stone replace #logs[axis=y]
+fill 0 0 0 1 1 1 stone replace #minecraft:logs
+fill 0 0 0 1 1 1 stone replace #logs{}
+fill 0 0 0 1 1 1 stone replace #logs[nope=1]
+fill 0 0 0 1 1 1 stone replace #logs[axis=] destroy
+fill 0 0 0 1 1 1 stone replace #logs[axis=q]
+fill 0 0 0 1 1 1 stone replace #nope
+fill 0 0 0 1 1 1 stone replace #
+fill 0 0 0 1 1 1 stone replace #logs[
+fill 0 0 0 1 1 1 stone replace #logs[axis=y
+fill 0 0 0 1 1 1 stone replace #logs[axis=y b]
+fill 0 0 0 1 1 1 stone replace #logs[axis]
+fill 0 0 0 1 1 1 stone replace #logs[axis=y,axis=x]
+clone 0 0 0 1 1 1 2 2 2
+clone 0 0 0 1 1 1 2 2 2 replace move
+clone 0 0 0 1 1 1 2 2 2 masked force
+clone 0 0 0 1 1 1 2 2 2 filtered stone normal
+clone 0 0 0 1 1 1 2 2 2 strict
+clone 0 0 0 1 1 1 2 2 2 strict masked move
+clone from minecraft:overworld 0 0 0 1 1 1 to minecraft:the_nether 2 2 2
+give @s nope
+give @s minecraft:nope
+give @s #minecraft:logs
+give @s *
+give @s Minecraft:stone
+give @s stone[
+give @s stone[damage]
+give @s stone[damage=5
+give @s stone[!damage=5]
+give @s stone[damage=5}
+give @s stone[nope=1]
+give @s stone[!nope]
+give @s stone[=5]
+give @s stone[!]
+give @s stone[ ]
+give @s stone[unknown:thing=1]
+give @s stone[damage=5,damage=6]
+give @s stone[damage=5,!damage]
+give @s stone[damage=5,
+give @s stone[!
+clear
+clear @s
+clear @s stone
+clear @s *
+clear @s #planks
+clear @s stone 0
+clear @s stone 5
+clear @s stone[damage=5]
+clear @s stone[!damage] 3
+clear @s stone[count=1]
+clear @s stone[count~1]
+clear @s stone[count~{min:1}]
+clear @s stone[damage|max_damage=5]
+clear @s *[damage=5]
+clear @s #minecraft:planks[damage=5]
+clear @s stone[damage=1,count=2]
+clear @s stone[custom_data~{a:1}]
+clear @s stone[max_damage~{}]
+item replace entity @s weapon.mainhand with stone
+item replace entity @s hotbar.0 with stone[damage=1] 3
+item replace block 0 0 0 container.0 from entity @s weapon.offhand
+item replace entity @s armor.head from block 0 0 0 container.53 a:b
+item fill entity @s hotbar.* with stone
+item override block ~ ~ ~ container.1 with diamond 64
+item modify entity @s weapon.mainhand a:b
+item modify block 0 0 0 container.0 a:b
+item modify entity @s weapon.mainhand nope
+loot give @s loot nope
+item replace entity @s nope with stone
+loot give @s loot chests/x
+loot insert 0 0 0 loot minecraft:chests/simple_dungeon
+loot spawn ~ ~ ~ loot chests/x
+loot replace entity @s container.0 loot chests/x
+loot replace entity @s weapon.mainhand loot chests/x
+loot replace entity @s weapon.offhand loot chests/x
+loot replace entity @s armor.head loot chests/x
+loot replace entity @s armor.feet loot chests/x
+loot replace entity @s hotbar.8 loot chests/x
+loot replace entity @s enderchest.26 loot chests/x
+loot replace entity @s horse.chest loot chests/x
+loot replace entity @s horse.14 loot chests/x
+loot replace entity @s mob.inventory.7 loot chests/x
+loot replace entity @s player.cursor loot chests/x
+loot replace entity @s contents loot chests/x
+loot replace entity @s inventory.5 loot chests/x
+loot replace entity @s saddle loot chests/x
+loot replace entity @s player.crafting.0 loot chests/x
+loot replace entity @s container.53 loot chests/x
+loot replace entity @s weapon loot chests/x
+loot replace entity @s armor.body loot chests/x
+loot replace entity @s hotbar.0 5 loot chests/x
+loot give @s kill @p
+loot give @s mine 0 0 0
+loot give @s mine 0 0 0 mainhand
+loot give @s mine 0 0 0 diamond_sword[damage=1]
+loot give @s fish gameplay/fishing 0 0 0
+loot replace block 0 0 0 container.0 3 fish gameplay/fishing 0 0 0 offhand
+loot replace entity @s container.54 loot chests/x
+loot replace entity @s nope loot chests/x
+loot replace entity @s container.a loot chests/x
+loot replace entity @s armor. loot chests/x
+loot replace entity @s hotbar.9 loot chests/x
+loot replace entity @s container.-1 loot chests/x
+loot replace entity @s container loot chests/x
+loot replace entity @s container.0.0 loot chests/x
+loot replace entity @s weapon. loot chests/x
+loot replace entity @s armor.nope loot chests/x
+loot replace entity @s enderchest.27 loot chests/x
+loot replace entity @s villager.0 loot chests/x
+loot replace entity @s horse.chest.4 loot chests/x
+loot replace entity @s horse.15 loot chests/x
+loot replace entity @s container.* loot chests/x
+loot replace entity @s hotbar.* loot chests/x
+loot replace entity @s armor.* loot chests/x
+say hello
+say @a
+say two  spaces
+say @a hello @p
+say hi @e[type=pig] there
+say hello world @
+say @x hello
+say @a[x=1]
+execute as @a at @s run say hi
+execute if entity @s run say x
+execute store result score @s kills run say x
+scoreboard objectives list
+scoreboard objectives modify a displayname {text:"x"}
+scoreboard objectives modify a rendertype hearts
+scoreboard objectives modify a displayautoupdate true
+scoreboard objectives modify a numberformat
+scoreboard objectives modify a numberformat styled {color:"red"}
+scoreboard objectives remove a
+scoreboard objectives setdisplay sidebar.team.dark_red a
+scoreboard objectives setdisplay list
+scoreboard players list
+scoreboard players list *
+scoreboard players set #a.b=c o -2147483648
+scoreboard players add @a o 0
+scoreboard players remove * o 5
+scoreboard players get @s o
+scoreboard players reset *
+scoreboard players reset * o
+scoreboard players enable @a o
+scoreboard players display name x o
+scoreboard players display name x o "n"
+scoreboard players display numberformat x o fixed "n"
+scoreboard players operation a o >< b p
+team list
+team list t
+team add t {text:"T"}
+team remove t
+team empty t
+team join t
+team join t @a
+team leave *
+team modify t displayName "x"
+team modify t color reset
+team modify t color light_purple
+team modify t friendlyFire false
+team modify t seeFriendlyInvisibles true
+team modify t nametagVisibility hideForOwnTeam
+team modify t deathMessageVisibility never
+team modify t collisionRule pushOtherTeams
+team modify t prefix "["
+team modify t suffix "]"
+trigger o
+trigger o add -3
+trigger o set 3
+recipe give @s *
+recipe take @a stick
+advancement grant @s only story/root
+advancement revoke @a only a:b two words
+advancement grant @s through story/root
+advancement revoke @s everything
+execute positioned ~ ~ ~ rotated ~ ~ run say x
+execute if score @s kills matches 1..5 run say x
+execute if score @s kills <= Player kills run say x
+execute if score @s kills = * kills run say x
+execute if block ~ ~ ~ minecraft:stone run say x
+execute if data entity @s {a:1} run say x
+execute if predicate a:b run say x
+execute summon minecraft:pig run say x
+execute on vehicle run say x
+execute on passengers run say x
+execute on origin run say x
+execute align xyz run say x
+execute align zx run say x
+execute anchored eyes run say x
+execute in minecraft:the_nether run say x
+execute in nope run say x
+execute facing 1 2 3 run say x
+execute facing entity @s eyes run say x
+execute rotated as @s run say x
+execute positioned over world_surface run say x
+execute positioned as @s run say x
+execute store success storage a:b c int 1.0 run say x
+execute store result bossbar a:b value run say x
+execute store result entity @s Health float 1 run say x
+execute store result block 0 0 0 a byte 2 run say x
+execute if biome ~ ~ ~ minecraft:plains run say x
+execute if loaded ~ ~ ~ run say x
+execute if items entity @s weapon.mainhand minecraft:stone run say x
+execute if function foo:bar run say x
+execute if function #foo:bar run say x
+execute if stopwatch foo:bar 1.. run say x
+execute if blocks 0 0 0 1 1 1 2 2 2 all run say x
+execute if blocks 0 0 0 1 1 1 2 2 2 masked run say x
+execute if slots entity @s hotbar.* run say x
+execute run execute run say x
+execute if entity @s
+execute unless dimension minecraft:overworld
+execute if block 0 0 0 #logs
+execute if score @s kills matches 1
+execute if score @s kills matches 1..
+execute if score @s kills matches ..5
+execute if score @s kills matches 0..0
+execute if score @s kills matches -5..-1
+execute if score @s kills matches 5..5
+execute if score @s kills matches 0
+execute if data entity @s foo
+execute if data entity @s foo.bar
+execute if data entity @s foo[0]
+execute if data entity @s foo[]
+execute if data entity @s foo[{a:1}]
+execute if data entity @s {a:1}
+execute if data entity @s foo{a:1}
+execute if data entity @s "quoted key".x
+execute if data entity @s a.b[2].c
+execute if data entity @s [0]
+execute if data entity @s foo[-1]
+execute if data entity @s a[0][1]
+execute if data entity @s a[0].b
+execute if data entity @s a{b:1}.c
+execute if data entity @s 'a b'
+execute if data entity @s {}
+execute if data entity @s a[{}]
+execute if data entity @s a.
+execute if data entity @s Items[{Slot:0b}].id
+execute if data entity @s _x
+execute if data entity @s 1a
+execute if data entity @s a:b
+execute if data entity @s a/b
+execute if data entity @s a+b
+execute if data entity @s é
+tp @s 1 2 3
+tp @e[type=pig] ~ ~ ~
+tp @s 1 2 3 90 0
+tp @s ~ ~ ~ facing 0 0 0
+tp @s ~ ~ ~ facing entity @p eyes
+teleport @s ~ ~ ~ facing entity @p feet
+execute as @a at @s run tp @s 0 0 0
+tp 1 2 3
+teleport ~ ~10 ~
+tp @s
+tp Player
+tp @e @s
+tp @a Player
+execute anchored head run say x
+execute anchored Eyes run say x
+execute facing entity @s x
+execute align xx run say x
+execute align q run say x
+execute align xyzx run say x
+execute align X run say x
+execute positioned as @s x
+execute positioned over surface run say x
+execute positioned over WORLD_SURFACE run say x
+execute if score @s kills matches ..
+execute if score @s kills matches a
+execute if score @s kills matches 5..1
+execute if stopwatch a 2..1
+execute if data entity @s .
+execute if data entity @s foo..bar
+execute if data entity @s {a:1}{b:2}
+execute if data entity @s a.{b:1}
+execute if data entity @s foo.]
+execute if data entity @s []foo
+execute if data entity @s foo[0
+execute if data entity @s foo]
+execute if data entity @s [{a:1}]x
+execute if data entity @s foo[{a:1}
+execute if data entity @s foo"bar"
+execute if data entity @s "foo
+execute if data entity @s foo."bar
+execute if data entity @s a{
+execute as @a run gamemode nope
+execute if entity @s run gamemode x
+execute store result entity @e Health int 1 run say x
+say @e[
+say hi @e[type=pig
+say @e[type=nope]
+say @a[limit=0] hi
+me waves
+msg @a hello
+tell @a hello
+w Player hello there
+teammsg hello
+tm hello
+tellraw @a {"text":"x"}
+tellraw @a "x"
+tellraw @a {text:"a",extra:["b",{text:"c"}]}
+title @a title {"text":"x"}
+title @a subtitle "x"
+title @a actionbar "x"
+title @a times 1 2 3
+title @a times 1s 2s 3s
+title @a clear
+title @a reset
+list
+list uuids
+seed
+version
+defaultgamemode survival
+difficulty
+difficulty hard
+difficulty peaceful
+experience add @s 5
+experience add @s 5 levels
+experience add @s -5 points
+experience set @s 5 levels
+experience query @s levels
+xp add @s 1
+playsound ui.button.click
+playsound foo:bar
+playsound a master
+playsound a voice @a
+playsound a ui @a ~ ~ ~ 1 2 1
+stopsound @a
+stopsound @a * a:b
+stopsound @a music
+stopsound @a hostile entity.pig.ambient
+particle flame
+particle minecraft:flame ~ ~ ~
+particle flame 0 0 0 1 1 1 0.5 10
+particle flame 0 0 0 1 1 1 0 10 force
+particle flame 0 0 0 1 1 1 0 10 normal @a
+particle dust{color:[1.0,0.0,0.0],scale:1.0}
+particle nope
+particle minecraft: ~ ~ ~
+tag @e add a
+tag @s remove a.b-c
+tag @s list
+kill "é😀
+kill "😀😀abcdef
+kill "é" x
+summon pig ~ ~ ~ {
+summon pig ~ ~ ~ {a:x
+summon pig ~ ~ ~ {a:99999999999}
+summon pig ~ ~ ~ {"":1}
+summon pig ~ ~ ~ {a:1.2.3}
+summon pig ~ ~ ~ {a:--1}
+tellraw @a [
+tellraw @a [1
+tellraw @a [I;1.5]
+summon pig ~ ~ ~ {v:'\q'}
+tellraw @a [I;,]
+tellraw @a [I; ,]
+tellraw @a [I;1,,2]
+tellraw @a [I;foo]
+tellraw @a [I;.]
+tellraw @a [I;+ ,]
+tellraw @a [I;- ,]
+summon pig ~ ~ ~ {v:[I;,]}
+summon pig ~ ~ ~ {a:0x}
+tellraw @a [I;0x]
+summon pig ~ ~ ~ {v:'\u12'}
+summon pig ~ ~ ~ {v:'abc
+summon pig ~ ~ ~ {v:128b}
+summon pig ~ ~ ~ {v:65536us}
+summon pig ~ ~ ~ {v:0xffsb}
+summon pig ~ ~ ~ {v:-0xff}
+summon pig ~ ~ ~ {v:1e400}
+summon pig ~ ~ ~ {v:01}
+summon pig ~ ~ ~ {v:[B;1s]}
+summon pig ~ ~ ~ {v:[I;1L]}
+summon pig ~ ~ ~ {v:'\U00110000'}
+summon pig ~ ~ ~ {v:'\u123'}
+summon pig ~ ~ ~ {v:bool('true')}
+summon pig ~ ~ ~ {v:uuid('invalid')}
+summon pig ~ ~ ~ {v:unknown(1)}
+summon pig ~ ~ ~ {v:{'':1}}
+summon pig ~ ~ ~ {v:[1}
+summon pig ~ ~ ~ {v:{a}
+summon pig ~ ~ ~ {v:300b}
+summon pig ~ ~ ~ {}
+summon pig ~ ~ ~ {a:1}
+summon pig ~ ~ ~ {a:1b,b:"x",c:[1,2,3]}
+summon pig ~ ~ ~ {a:{b:{c:1}}}
+summon pig ~ ~ ~ {"quoted key":1}
+summon pig ~ ~ ~ {'single':1}
+summon pig ~ ~ ~ {a:[I;1,2,3]}
+summon pig ~ ~ ~ {a:[B;1b,2b]}
+summon pig ~ ~ ~ {a:[L;1L,2L]}
+summon pig ~ ~ ~ {a:1.5f,b:2d,c:3L,d:4s}
+summon pig ~ ~ ~ {a:1,}
+summon pig ~ ~ ~ { a : 1 }
+summon pig ~ ~ ~ {a:true,b:false}
+summon pig ~ ~ ~ {a:1.5e3}
+summon pig ~ ~ ~ {a:0x10}
+summon pig ~ ~ ~ {a:0b101}
+summon pig ~ ~ ~ {a:-1b}
+summon pig ~ ~ ~ {a:+1}
+summon pig ~ ~ ~ {a:"\n"}
+summon pig ~ ~ ~ {a:[]}
+summon pig ~ ~ ~ {a:[[1],[2]]}
+summon pig ~ ~ ~ {a:1_000}
+summon pig ~ ~ ~ {a:bare}
+summon pig ~ ~ ~ {a:.5}
+summon pig ~ ~ ~ {a:5.}
+summon pig ~ ~ ~ {a:1,a:2}
+summon pig ~ ~ ~ {a:[I;]}
+summon pig ~ ~ ~ {a:"\u00e9"}
+summon pig ~ ~ ~ {v:[I;+1,-2,]}
+summon pig ~ ~ ~ {byte:0xffub,short:65535us,int:0xffffffff,long:0xffffffffffffffffL,signed:-0x80sb,binary:0b1111,float:1 . 25 f,array:[I;1b,2s,3],flags:[TRUE,FALSE,bool(256)],uuid:uuid('1-1-1-1-1')}
+gam
+/gam
+gamemode 
+worldborder center 
+worldborder center ^
+worldborder 
+gamemode s
+give @s dia
+give @s sword
+kill @e[ty
+kill @s[x=1,
+kill @e[sort=
+setblock 0 0 0 oak_stairs[fa
+setblock 0 0 0 oak_stairs[facing=n
+setblock 0 0 0 oak_stairs[facing=
+setblock 0 0 0 oak
+setblock 0 0 0 cake[bites=
+tp 
+summon pig ~ 
+summon pig ^
+tp @s ~ ~ ~ 
+time set 5
+scoreboard objectives setdisplay si
+team modify t color 
+team modify t 
+scoreboard players operation a o 
+trigger o 
+locate biome pl
+effect give @s speed 
+effect give @s speed 1 1 
+execute if entity @s 
+execute run gam
+gamerule keep
+difficulty 
+summon pl
+execute anchored 
+loot replace entity @s weapon.m
+nope 
+kill pl
+execute as Pl
+weather 
+give @s stone 

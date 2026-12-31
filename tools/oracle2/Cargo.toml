@@ -1,0 +1,68 @@
+# Test tooling only, never part of the game. Second-stage oracle: links the real Horizon crates and
+# dumps expected values for the survival, menu, network and world generation modules.
+#   oracle2         quick: needs no game data
+#   oracle2-client  heavy: Horizon's client library, reads the prepared resources (feature `client`)
+[package]
+name = "oracle2"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-3.0-or-later"
+publish = false
+autobins = false
+
+[workspace]
+
+[[bin]]
+name = "oracle2"
+path = "src/quick/main.rs"
+
+[[bin]]
+name = "oracle2-client"
+path = "src/client/main.rs"
+required-features = ["client"]
+
+[features]
+client = ["dep:horizon_client", "dep:horizon-client-core", "dep:horizon-items", "dep:horizon-assets", "dep:mod_api", "dep:horizon-gameplay"]
+# New fixture modules: run.sh leaves one out when it does not compile, so that the others still run.
+projectile = []
+vitals = []
+entmodel = ["dep:glam"]
+enchfx = []
+water = []
+land = []
+boat = []
+horse = []
+mounts = []
+cart = ["dep:glam"]
+blockuse = []
+structure = []
+features2 = []
+features = []
+
+[dependencies]
+horizon-core = { path = "../../reference/horizon/crates/horizon-core" }
+horizon-world = { path = "../../reference/horizon/crates/horizon-world" }
+horizon-protocol = { path = "../../reference/horizon/crates/horizon-protocol" }
+horizon-items = { path = "../../reference/horizon/crates/horizon-items", optional = true }
+horizon-assets = { path = "../../reference/horizon/crates/horizon-assets", optional = true }
+horizon-client-core = { path = "../../reference/horizon/crates/horizon-client-core", optional = true }
+horizon_client = { package = "horizon-client-lib", path = "../../reference/horizon/crates/horizon-client-lib", default-features = false, optional = true }
+mod_api = { package = "horizon-mod-vocab", path = "../../reference/horizon/crates/horizon-mod-vocab", optional = true }
+horizon-gameplay = { path = "../../reference/horizon/crates/horizon-gameplay", optional = true }
+serde_json = "1"
+glam = { version = "0.30", optional = true }
+
+[profile.dev]
+debug = 0
+opt-level = 1
+codegen-units = 16
+incremental = false
+debug-assertions = false
+overflow-checks = false
+
+# Horizon's workspace patches these crates; a crate outside it has to repeat them.
+[patch.crates-io]
+wgpu-hal = { path = "../../reference/horizon/third_party/wgpu-hal" }
+naga = { path = "../../reference/horizon/third_party/naga" }
+pp-rs = { path = "../../reference/horizon/third_party/pp-rs" }
+libmimalloc-sys = { path = "../../reference/horizon/third_party/libmimalloc-sys" }

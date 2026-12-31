@@ -1,0 +1,589 @@
+# Scenes for the villagers in the language of Horizon's mob_ai_probe, written by test/vil_scn.py. See villager.md.
+# 0
+scenario villager_player ticks=200 
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 11 persistent
+end
+# 1
+scenario villager_alone ticks=200 
+origin 0 0
+mob minecraft:villager 0.5 -60 0.5 90 78 persistent
+end
+# 2
+scenario villager_village ticks=300 
+origin 0 0
+block 4 -60 0 minecraft:composter
+block -4 -60 2 minecraft:red_bed[facing=north,part=foot]
+block -4 -60 1 minecraft:red_bed[facing=north,part=head]
+block 0 -60 -6 minecraft:bell
+player 12.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 51 persistent
+end
+# 3
+scenario iron_golem_village_0 ticks=400 difficulty=0
+origin 0 0
+block 4 -60 0 minecraft:composter
+block -4 -60 2 minecraft:red_bed[facing=north,part=foot]
+block -4 -60 1 minecraft:red_bed[facing=north,part=head]
+block 0 -60 -6 minecraft:bell
+block 8 -60 -3 minecraft:oak_door[facing=east,half=lower]
+block 8 -59 -3 minecraft:oak_door[facing=east,half=upper]
+mob minecraft:iron_golem 0.5 -60 3.5 0 240 persistent
+end
+# 4
+scenario iron_golem_village_1 ticks=400 difficulty=0
+origin 0 0
+block 4 -60 0 minecraft:composter
+block -4 -60 2 minecraft:red_bed[facing=north,part=foot]
+block -4 -60 1 minecraft:red_bed[facing=north,part=head]
+block 0 -60 -6 minecraft:bell
+block 8 -60 -3 minecraft:oak_door[facing=east,half=lower]
+block 8 -59 -3 minecraft:oak_door[facing=east,half=upper]
+mob minecraft:iron_golem 6.5 -60 3.5 0 241 persistent
+end
+# 5
+scenario iron_golem_outside_village ticks=400 difficulty=0
+origin 0 0
+block 4 -60 0 minecraft:composter
+block -4 -60 2 minecraft:red_bed[facing=north,part=foot]
+block -4 -60 1 minecraft:red_bed[facing=north,part=head]
+block 0 -60 -6 minecraft:bell
+block 8 -60 -3 minecraft:oak_door[facing=east,half=lower]
+block 8 -59 -3 minecraft:oak_door[facing=east,half=upper]
+mob minecraft:iron_golem 30.5 -60 3.5 0 242 persistent
+end
+# 6
+scenario villager_gossip_idle ticks=400 time=100
+origin 0 0
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 61 persistent gossip=player:minor_negative:100 gossip=player:major_positive:15 gossip=player:trading:20 gossip=player:minor_positive:3
+mob minecraft:villager 2.5 -60 0.5 180 62 persistent gossip=player:minor_positive:50
+end
+# 7
+scenario villager_gossip_bell ticks=400 time=9500
+origin 0 0
+block 0 -60 -6 minecraft:bell
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 61 persistent gossip=player:minor_negative:100 gossip=player:major_positive:15 gossip=player:trading:20 gossip=player:minor_positive:3
+mob minecraft:villager 2.5 -60 0.5 180 62 persistent gossip=player:minor_positive:50
+end
+# 8
+scenario villager_breed ticks=900 time=100
+origin 0 0
+block -6 -60 6 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 5 minecraft:red_bed[facing=north,part=head]
+block 3 -60 6 minecraft:red_bed[facing=north,part=foot]
+block 3 -60 5 minecraft:red_bed[facing=north,part=head]
+block 6 -60 6 minecraft:red_bed[facing=north,part=foot]
+block 6 -60 5 minecraft:red_bed[facing=north,part=head]
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 71 persistent inv=bread*3
+mob minecraft:villager 2.5 -60 0.5 180 72 persistent inv=bread*3 food=4
+end
+# 9
+scenario villager_breed_2 ticks=900 time=100
+origin 0 0
+block -6 -60 6 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 5 minecraft:red_bed[facing=north,part=head]
+block 3 -60 6 minecraft:red_bed[facing=north,part=foot]
+block 3 -60 5 minecraft:red_bed[facing=north,part=head]
+block 6 -60 6 minecraft:red_bed[facing=north,part=foot]
+block 6 -60 5 minecraft:red_bed[facing=north,part=head]
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 73 persistent inv=bread*3
+mob minecraft:villager 2.5 -60 0.5 180 74 persistent inv=bread*3 food=4
+end
+# 10
+scenario villager_breed_hungry ticks=400 time=100
+origin 0 0
+block -6 -60 6 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 5 minecraft:red_bed[facing=north,part=head]
+mob minecraft:villager 0.5 -60 0.5 0 75 persistent inv=bread*2
+mob minecraft:villager 2.5 -60 0.5 180 76 persistent inv=bread*3
+end
+# 11
+scenario villager_grows_up_201 ticks=120 time=2000
+origin 0 0
+player 8.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 201 persistent age=-30
+end
+# 12
+scenario villager_grows_up_202 ticks=120 time=2000
+origin 0 0
+player 8.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 202 persistent age=-30
+end
+# 13
+scenario villager_kids_tag ticks=400 time=2000
+origin 0 0
+block 0 -60 -6 minecraft:bell
+player 12.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 231 persistent age=-24000
+mob minecraft:villager 2.5 -60 0.5 0 232 persistent age=-24000
+mob minecraft:villager 1.5 -60 2.5 0 233 persistent age=-24000
+end
+# 14
+scenario villager_job_in_box ticks=300 
+origin 0 0
+fill -4 -60 -4 4 -58 4 minecraft:stone
+fill -3 -60 -3 3 -58 3 minecraft:air
+fill -4 -60 0 -4 -59 0 minecraft:air
+block 0 -60 0 minecraft:composter
+mob minecraft:villager 10.5 -60 0.5 90 54 persistent
+end
+# 15
+scenario villager_golem_gossip ticks=200 time=100
+origin 0 0
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 81 persistent slept=1
+mob minecraft:villager 2.5 -60 0.5 180 82 persistent slept=1
+mob minecraft:villager 0.5 -60 2.5 90 83 persistent slept=1
+mob minecraft:villager 2.5 -60 2.5 270 84 persistent slept=1
+mob minecraft:villager 1.5 -60 -1.5 0 85 persistent slept=1
+end
+# 16
+scenario villager_golem_roof ticks=200 time=100
+origin 0 0
+fill -10 -57 -12 13 -57 13 minecraft:glass
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 81 persistent slept=1
+mob minecraft:villager 2.5 -60 0.5 180 82 persistent slept=1
+mob minecraft:villager 0.5 -60 2.5 90 83 persistent slept=1
+mob minecraft:villager 2.5 -60 2.5 270 84 persistent slept=1
+mob minecraft:villager 1.5 -60 -1.5 0 85 persistent slept=1
+end
+# 17
+scenario villager_golem_paths ticks=400 time=100
+origin 0 0
+fill -10 -61 -12 13 -61 13 minecraft:dirt_path
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 81 persistent slept=1
+mob minecraft:villager 2.5 -60 0.5 180 82 persistent slept=1
+mob minecraft:villager 0.5 -60 2.5 90 83 persistent slept=1
+mob minecraft:villager 2.5 -60 2.5 270 84 persistent slept=1
+mob minecraft:villager 1.5 -60 -1.5 0 85 persistent slept=1
+end
+# 18
+scenario villager_golem_panic ticks=100 time=18000
+origin 0 0
+fill -2 -60 -3 4 -60 4 minecraft:oak_fence
+fill -1 -60 -2 3 -60 3 minecraft:air
+player 14.5 -60 0.5
+mob minecraft:villager 0.5 -60 0.5 0 81 persistent slept=1
+mob minecraft:villager 2.5 -60 0.5 180 82 persistent slept=1
+mob minecraft:villager 0.5 -60 2.5 90 83 persistent slept=1
+mob minecraft:zombie 6.5 -60 0.5 90 86 persistent noai
+end
+# 19
+scenario vday_morning ticks=2500 time=1000 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 301 persistent
+mob minecraft:villager 2.5 -60 3.5 0 302 persistent
+mob minecraft:villager -2.5 -60 2.5 0 303 persistent
+end
+# 20
+scenario vday_noon ticks=2500 time=8000 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 301 persistent
+mob minecraft:villager 2.5 -60 3.5 0 302 persistent
+mob minecraft:villager -2.5 -60 2.5 0 303 persistent
+end
+# 21
+scenario vday_evening ticks=2500 time=10800 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 301 persistent
+mob minecraft:villager 2.5 -60 3.5 0 302 persistent
+mob minecraft:villager -2.5 -60 2.5 0 303 persistent
+end
+# 22
+scenario vday_dawn ticks=2500 time=22800 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 301 persistent
+mob minecraft:villager 2.5 -60 3.5 0 302 persistent
+mob minecraft:villager -2.5 -60 2.5 0 303 persistent
+end
+# 23
+scenario vnight_311 ticks=1500 time=12000 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+mob minecraft:villager 0.5 -60 2.5 0 311 persistent
+end
+# 24
+scenario vnight_312 ticks=1500 time=12000 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+mob minecraft:villager 0.5 -60 2.5 0 312 persistent
+end
+# 25
+scenario vwhole_day ticks=24000 time=0 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+mob minecraft:villager 0.5 -60 2.5 0 321 persistent
+end
+# 26
+scenario vjob_barrel ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:barrel
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 330 persistent
+end
+# 27
+scenario vjob_blast_furnace ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:blast_furnace
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 331 persistent
+end
+# 28
+scenario vjob_brewing_stand ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:brewing_stand
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 332 persistent
+end
+# 29
+scenario vjob_cartography_table ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:cartography_table
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 333 persistent
+end
+# 30
+scenario vjob_cauldron ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:cauldron
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 334 persistent
+end
+# 31
+scenario vjob_fletching_table ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:fletching_table
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 335 persistent
+end
+# 32
+scenario vjob_grindstone ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:grindstone
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 336 persistent
+end
+# 33
+scenario vjob_smoker ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:smoker
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 337 persistent
+end
+# 34
+scenario vjob_stonecutter ticks=600 time=2000
+origin 0 0
+block 5 -60 3 minecraft:stonecutter
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 338 persistent
+end
+# 35
+scenario vone_job_two_men ticks=800 time=2000
+origin 0 0
+block 5 -60 3 minecraft:lectern
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 341 persistent
+mob minecraft:villager 1.5 -60 4.5 0 342 persistent
+end
+# 36
+scenario vone_bed_two_men ticks=800 time=12000
+origin 0 0
+block 4 -60 3 minecraft:red_bed[facing=north,part=foot]
+block 4 -60 2 minecraft:red_bed[facing=north,part=head]
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 343 persistent
+mob minecraft:villager 1.5 -60 5.5 0 344 persistent
+end
+# 37
+scenario vjob_taken_away ticks=500 time=2000
+origin 0 0
+block 5 -60 3 minecraft:lectern
+at 250 block 5 -60 3 minecraft:air
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 345 persistent
+end
+# 38
+scenario vbed_taken_away ticks=900 time=12100
+origin 0 0
+block 4 -60 3 minecraft:red_bed[facing=north,part=foot]
+block 4 -60 2 minecraft:red_bed[facing=north,part=head]
+at 500 block 4 -60 3 minecraft:air
+at 500 block 4 -60 2 minecraft:air
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 0.5 0 346 persistent
+end
+# 39
+scenario vhurt ticks=400 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 3.5 -60 2.5
+hurt 40 0
+hurt 100 0
+mob minecraft:villager 0.5 -60 2.5 0 347 persistent
+mob minecraft:villager 5.5 -60 1.5 0 348 persistent
+end
+# 40
+scenario vzombie ticks=500 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 349 persistent
+mob minecraft:villager 2.5 -60 3.5 0 350 persistent
+mob minecraft:zombie 6.5 -60 0.5 90 351 persistent noai
+end
+# 41
+scenario vplayer_near ticks=800 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 3.5 -60 4.5 hand=minecraft:emerald
+mob minecraft:villager 0.5 -60 2.5 0 352 persistent profession=librarian level=2 xp=12
+end
+# 42
+scenario vnitwit ticks=600 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 353 persistent profession=nitwit
+end
+# 43
+scenario vchild ticks=2000 time=2500 daycycle
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 354 persistent age=-24000
+mob minecraft:villager 2.5 -60 3.5 0 355 persistent
+end
+# 44
+scenario vgolem_day ticks=2000 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 301 persistent
+mob minecraft:villager 2.5 -60 3.5 0 302 persistent
+mob minecraft:villager -2.5 -60 2.5 0 303 persistent
+mob minecraft:iron_golem 4.5 -60 2.5 0 356 persistent
+end
+# 45
+scenario vgolem_far ticks=1200 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+player 14.5 -60 -12.5
+mob minecraft:villager 0.5 -60 2.5 0 357 persistent
+mob minecraft:iron_golem 40.5 -60 2.5 0 358 persistent
+end
+# 46
+scenario vgolem_alone ticks=1500 time=3000
+origin 0 0
+block -6 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -6 -60 3 minecraft:red_bed[facing=north,part=head]
+block -8 -60 4 minecraft:red_bed[facing=north,part=foot]
+block -8 -60 3 minecraft:red_bed[facing=north,part=head]
+fill 6 -60 3 12 -57 9 minecraft:oak_planks
+fill 7 -60 4 11 -58 8 minecraft:air
+block 9 -60 3 minecraft:oak_door[facing=south,half=lower]
+block 9 -59 3 minecraft:oak_door[facing=south,half=upper]
+block 10 -60 7 minecraft:red_bed[facing=north,part=foot]
+block 10 -60 6 minecraft:red_bed[facing=north,part=head]
+block -5 -60 -5 minecraft:lectern
+block 5 -60 -6 minecraft:smithing_table
+block 0 -60 -9 minecraft:loom
+block 0 -60 0 minecraft:bell
+mob minecraft:iron_golem 4.5 -60 2.5 0 359 persistent
+end

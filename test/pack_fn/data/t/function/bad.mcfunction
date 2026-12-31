@@ -1,0 +1,2 @@
+say fine
+nosuchcommand here

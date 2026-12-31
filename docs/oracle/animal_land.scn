@@ -1,0 +1,513 @@
+# Scenes for animal_land*.s in the language of Horizon's mob_ai_probe. See animal_land.md. Record field scene = the number behind the #.
+# 0
+scenario bee_alone_151 ticks=400
+origin 0 0
+mob minecraft:bee 0.5 -58 0.5 0 151 persistent
+end
+# 1
+scenario bee_alone_152 ticks=400
+origin 0 0
+mob minecraft:bee 0.5 -58 0.5 0 152 persistent
+end
+# 2
+scenario bee_flowers_153 ticks=700
+origin 0 0
+fill 3 -60 2 5 -60 4 minecraft:dandelion
+mob minecraft:bee 0.5 -58 0.5 0 153 persistent
+end
+# 3
+scenario bee_flowers_154 ticks=700
+origin 0 0
+fill 3 -60 2 5 -60 4 minecraft:dandelion
+mob minecraft:bee 0.5 -58 0.5 0 154 persistent
+end
+# 4
+scenario bee_tempted ticks=200
+origin 0 0
+player 6.5 -60 0.5 hand=minecraft:dandelion
+mob minecraft:bee 0.5 -58 0.5 0 155 persistent
+end
+# 5
+scenario bee_night ticks=300 time=18000
+origin 0 0
+fill 3 -60 2 5 -60 4 minecraft:dandelion
+mob minecraft:bee 0.5 -58 0.5 0 156 persistent
+end
+# 6
+scenario bee_rain ticks=300 rain
+origin 0 0
+fill 3 -60 2 5 -60 4 minecraft:dandelion
+mob minecraft:bee 0.5 -58 0.5 0 157 persistent
+end
+# 7
+scenario bee_pool ticks=200
+origin 0 0
+fill -3 -63 -3 3 -61 3 minecraft:water
+mob minecraft:bee 0.5 -62 0.5 0 158 persistent
+end
+# 8
+scenario bee_sting ticks=400
+origin 0 0
+player 4.5 -60 0.5
+mob minecraft:bee 0.5 -58 0.5 0 159 persistent
+hurt 20 0
+end
+# 9
+scenario bee_hive_night ticks=300 time=13000
+origin 0 0
+block 4 -60 0 minecraft:beehive[facing=west,honey_level=0]
+mob minecraft:bee 0.5 -58 0.5 0 161 persistent
+end
+# 10
+scenario bee_hive_rain ticks=300 rain
+origin 0 0
+block 4 -60 0 minecraft:beehive[facing=west,honey_level=0]
+mob minecraft:bee 0.5 -58 0.5 0 162 persistent
+end
+# 11
+scenario bee_hive_honey ticks=2600
+origin 0 0
+block 4 -60 0 minecraft:beehive[facing=west,honey_level=0]
+mob minecraft:bee 0.5 -58 0.5 0 164 persistent nectar
+end
+# 12
+scenario bee_baby ticks=200
+origin 0 0
+mob minecraft:bee 0.5 -58 0.5 0 165 persistent baby
+mob minecraft:bee 5.5 -58 0.5 0 166 persistent
+end
+# 13
+scenario bee_love ticks=300
+origin 0 0
+mob minecraft:bee 0.5 -58 0.5 0 167 persistent inlove
+mob minecraft:bee 5.5 -58 0.5 0 168 persistent inlove
+end
+# 14
+scenario fox_day_201 ticks=400
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 201 persistent
+end
+# 15
+scenario fox_day_202 ticks=400
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 202 persistent
+end
+# 16
+scenario fox_night_203 ticks=400 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 203 persistent
+end
+# 17
+scenario fox_night_204 ticks=400 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 204 persistent
+end
+# 18
+scenario fox_roof ticks=600
+origin 0 0
+fill -4 -57 -4 4 -57 4 minecraft:stone
+mob minecraft:fox 0.5 -60 0.5 0 205 persistent
+end
+# 19
+scenario fox_thunder ticks=300 rain thunder
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 206 persistent
+end
+# 20
+scenario fox_player ticks=300
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:fox 0.5 -60 0.5 0 207 persistent
+end
+# 21
+scenario fox_player_night ticks=300 time=18000
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:fox 0.5 -60 0.5 0 208 persistent
+end
+# 22
+scenario fox_berries ticks=500 time=18000
+origin 0 0
+fill 3 -60 2 5 -60 4 minecraft:sweet_berry_bush[age=3]
+mob minecraft:fox 0.5 -60 0.5 0 209 persistent
+end
+# 23
+scenario fox_chicken_210 ticks=400 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 210 persistent
+mob minecraft:chicken 8.5 -60 0.5 0 310 persistent noai
+end
+# 24
+scenario fox_chicken_211 ticks=400 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 211 persistent
+mob minecraft:chicken 8.5 -60 0.5 0 311 persistent noai
+end
+# 25
+scenario fox_wolf ticks=200 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 212 persistent
+mob minecraft:wolf 5.5 -60 0.5 0 312 persistent noai
+end
+# 26
+scenario fox_bear ticks=200 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 213 persistent
+mob minecraft:polar_bear 5.5 -60 0.5 0 313 persistent noai
+end
+# 27
+scenario fox_hurt ticks=200
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:fox 0.5 -60 0.5 0 214 persistent
+hurt 20 0
+end
+# 28
+scenario fox_love ticks=300 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 215 persistent inlove
+mob minecraft:fox 5.5 -60 0.5 0 216 persistent inlove
+end
+# 29
+scenario fox_baby ticks=300 time=18000
+origin 0 0
+mob minecraft:fox 0.5 -60 0.5 0 217 persistent baby
+mob minecraft:fox 6.5 -60 0.5 0 218 persistent
+end
+# 30
+scenario panda_alone_221 ticks=600
+origin 0 0
+mob minecraft:panda 0.5 -60 0.5 0 221 persistent
+end
+# 31
+scenario panda_alone_222 ticks=600
+origin 0 0
+mob minecraft:panda 0.5 -60 0.5 0 222 persistent
+end
+# 32
+scenario panda_player ticks=300
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:panda 0.5 -60 0.5 0 223 persistent
+end
+# 33
+scenario panda_tempted ticks=300
+origin 0 0
+player 6.5 -60 0.5 hand=minecraft:bamboo
+mob minecraft:panda 0.5 -60 0.5 0 224 persistent
+end
+# 34
+scenario panda_hurt ticks=300
+origin 0 0
+player 4.5 -60 0.5
+mob minecraft:panda 0.5 -60 0.5 0 225 persistent
+hurt 20 0
+end
+# 35
+scenario panda_thunder ticks=300 rain thunder
+origin 0 0
+mob minecraft:panda 0.5 -60 0.5 0 226 persistent
+end
+# 36
+scenario panda_love ticks=400
+origin 0 0
+fill 2 -60 2 5 -57 5 minecraft:bamboo
+mob minecraft:panda 0.5 -60 0.5 0 227 persistent inlove
+mob minecraft:panda -4.5 -60 0.5 0 228 persistent inlove
+end
+# 37
+scenario panda_baby ticks=400
+origin 0 0
+mob minecraft:panda 0.5 -60 0.5 0 229 persistent baby
+mob minecraft:panda 6.5 -60 0.5 0 230 persistent
+end
+# 38
+scenario goat_alone_241 ticks=900
+origin 0 0
+mob minecraft:goat 0.5 -60 0.5 0 241 persistent
+end
+# 39
+scenario goat_alone_242 ticks=900
+origin 0 0
+mob minecraft:goat 0.5 -60 0.5 0 242 persistent
+end
+# 40
+scenario goat_player ticks=900
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:goat 0.5 -60 0.5 0 243 persistent
+end
+# 41
+scenario goat_cow ticks=900
+origin 0 0
+mob minecraft:goat 0.5 -60 0.5 0 244 persistent
+mob minecraft:cow 8.5 -60 0.5 0 344 persistent noai
+end
+# 42
+scenario goat_log ticks=900
+origin 0 0
+fill 8 -60 -8 8 -58 8 minecraft:oak_log
+mob minecraft:goat 0.5 -60 0.5 0 245 persistent
+mob minecraft:cow 6.5 -60 0.5 0 345 persistent noai
+end
+# 43
+scenario goat_love ticks=300
+origin 0 0
+mob minecraft:goat 0.5 -60 0.5 0 246 persistent inlove
+mob minecraft:goat 4.5 -60 0.5 0 247 persistent inlove
+end
+# 44
+scenario goat_baby ticks=400
+origin 0 0
+mob minecraft:goat 0.5 -60 0.5 0 248 persistent baby
+mob minecraft:goat 6.5 -60 0.5 0 249 persistent
+end
+# 45
+scenario parrot_alone_181 ticks=400 difficulty=0
+origin 0 0
+mob minecraft:parrot 0.5 -60 0.5 0 181 persistent
+end
+# 46
+scenario parrot_alone_182 ticks=400 difficulty=0
+origin 0 0
+mob minecraft:parrot 0.5 -60 0.5 0 182 persistent
+end
+# 47
+scenario parrot_cow ticks=300 difficulty=0
+origin 0 0
+mob minecraft:parrot 0.5 -59 0.5 0 190 persistent
+mob minecraft:cow 5.5 -60 0.5 0 200 persistent noai
+end
+# 48
+scenario parrot_tree ticks=400 difficulty=0
+origin 0 0
+fill 4 -60 4 4 -56 4 minecraft:oak_log
+fill 2 -55 2 6 -55 6 minecraft:oak_leaves[persistent=true]
+mob minecraft:parrot 0.5 -60 0.5 0 183 persistent
+end
+# 49
+scenario parrot_falling ticks=100 difficulty=0
+origin 0 0
+mob minecraft:parrot 0.5 -50 0.5 0 184 persistent
+end
+# 50
+scenario parrot_owner ticks=300 difficulty=0
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:parrot 0.5 -60 0.5 0 185 persistent owned
+end
+# 51
+scenario turtle_alone_251 ticks=500
+origin 0 0
+mob minecraft:turtle 0.5 -60 0.5 0 251 persistent
+end
+# 52
+scenario turtle_alone_252 ticks=500
+origin 0 0
+mob minecraft:turtle 0.5 -60 0.5 0 252 persistent
+end
+# 53
+scenario turtle_water ticks=500
+origin 0 0
+fill -8 -63 -8 8 -61 8 minecraft:water
+mob minecraft:turtle 0.5 -62 0.5 0 253 persistent
+end
+# 54
+scenario turtle_shore ticks=600
+origin 0 0
+fill 4 -63 -8 14 -61 8 minecraft:water
+mob minecraft:turtle 0.5 -60 0.5 0 254 persistent
+end
+# 55
+scenario turtle_tempted ticks=300
+origin 0 0
+player 6.5 -60 0.5 hand=minecraft:seagrass
+mob minecraft:turtle 0.5 -60 0.5 0 255 persistent
+end
+# 56
+scenario turtle_love ticks=400
+origin 0 0
+mob minecraft:turtle 0.5 -60 0.5 0 256 persistent inlove
+mob minecraft:turtle 3.5 -60 0.5 0 257 persistent inlove
+end
+# 57
+scenario turtle_baby ticks=300
+origin 0 0
+mob minecraft:turtle 0.5 -60 0.5 0 258 persistent baby
+end
+# 58
+scenario bear_alone_261 ticks=400
+origin 0 0
+mob minecraft:polar_bear 0.5 -60 0.5 0 261 persistent
+end
+# 59
+scenario bear_alone_262 ticks=400
+origin 0 0
+mob minecraft:polar_bear 0.5 -60 0.5 0 262 persistent
+end
+# 60
+scenario bear_hurt ticks=200
+origin 0 0
+fill 3 -60 -2 7 -60 2 minecraft:sand
+mob minecraft:polar_bear 0.5 -60 0.5 270 187 persistent
+player 5.5 -59 0.5
+hurt 10 0
+end
+# 61
+scenario bear_cub ticks=300
+origin 0 0
+player 9.5 -60 0.5
+mob minecraft:polar_bear 0.5 -60 0.5 0 263 persistent
+mob minecraft:polar_bear 3.5 -60 0.5 0 264 persistent baby
+end
+# 62
+scenario bear_fox ticks=300
+origin 0 0
+mob minecraft:polar_bear 0.5 -60 0.5 0 265 persistent
+mob minecraft:fox 8.5 -60 0.5 0 365 persistent noai
+end
+# 63
+scenario bear_cub_hurt ticks=300
+origin 0 0
+player 9.5 -60 0.5
+mob minecraft:polar_bear 0.5 -60 0.5 0 266 persistent
+mob minecraft:polar_bear 3.5 -60 0.5 0 267 persistent baby
+hurt 20 1
+end
+# 64
+scenario mooshroom_alone_271 ticks=400
+origin 0 0
+mob minecraft:mooshroom 0.5 -60 0.5 0 271 persistent
+end
+# 65
+scenario mooshroom_alone_272 ticks=400
+origin 0 0
+mob minecraft:mooshroom 0.5 -60 0.5 0 272 persistent
+end
+# 66
+scenario mooshroom_love ticks=300
+origin 0 0
+mob minecraft:mooshroom 0.5 -60 0.5 0 273 persistent inlove
+mob minecraft:mooshroom 4.5 -60 0.5 0 274 persistent inlove
+end
+# 67
+scenario ocelot_alone ticks=300
+origin 0 0
+mob minecraft:ocelot 0.5 -60 0.5 0 281 persistent
+end
+# 68
+scenario ocelot_player ticks=200
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:ocelot 0.5 -60 0.5 0 182 persistent
+end
+# 69
+scenario ocelot_tempted ticks=200
+origin 0 0
+player 8.5 -60 0.5 hand=minecraft:cod
+mob minecraft:ocelot 0.5 -60 0.5 0 185 persistent
+end
+# 70
+scenario ocelot_chicken ticks=300
+origin 0 0
+mob minecraft:ocelot 0.5 -60 0.5 0 286 persistent
+mob minecraft:chicken 6.5 -60 0.5 0 386 persistent noai
+end
+# 71
+scenario armadillo_alone_291 ticks=400
+origin 0 0
+mob minecraft:armadillo 0.5 -60 0.5 0 291 persistent
+end
+# 72
+scenario armadillo_alone_292 ticks=400
+origin 0 0
+mob minecraft:armadillo 0.5 -60 0.5 0 292 persistent
+end
+# 73
+scenario armadillo_player ticks=300
+origin 0 0
+player 3.5 -60 0.5
+mob minecraft:armadillo 0.5 -60 0.5 0 293 persistent
+end
+# 74
+scenario armadillo_spider ticks=400
+origin 0 0
+mob minecraft:armadillo 0.5 -60 0.5 0 294 persistent
+mob minecraft:spider 4.5 -60 0.5 0 394 persistent noai
+end
+# 75
+scenario armadillo_hurt ticks=300
+origin 0 0
+player 4.5 -60 0.5
+mob minecraft:armadillo 0.5 -60 0.5 0 295 persistent
+hurt 20 0
+end
+# 76
+scenario armadillo_love ticks=300
+origin 0 0
+mob minecraft:armadillo 0.5 -60 0.5 0 296 persistent inlove
+mob minecraft:armadillo 4.5 -60 0.5 0 297 persistent inlove
+end
+# 77
+scenario sniffer_alone_72 ticks=1200
+origin 0 0
+mob minecraft:sniffer 0.5 -60 0.5 0 72 persistent
+end
+# 78
+scenario sniffer_alone_73 ticks=1200
+origin 0 0
+mob minecraft:sniffer 0.5 -60 0.5 0 73 persistent
+end
+# 79
+scenario sniffer_player ticks=400
+origin 0 0
+player 8.5 -60 0.5
+mob minecraft:sniffer 0.5 -60 0.5 0 71 persistent
+end
+# 80
+scenario sniffer_love ticks=300
+origin 0 0
+mob minecraft:sniffer 0.5 -60 0.5 0 91 persistent inlove
+mob minecraft:sniffer 4.5 -60 0.5 0 92 persistent inlove
+end
+# 81
+scenario sniffer_tempted ticks=200
+origin 0 0
+player 7.5 -60 0.5 hand=minecraft:torchflower_seeds
+mob minecraft:sniffer 0.5 -60 0.5 0 93 persistent
+end
+# 82
+scenario golem_carry ticks=600
+origin 0 0
+chest 4 -60 0 minecraft:copper_chest[facing=north,type=single,waterlogged=false] cobblestone*20,-,iron_ingot*5
+chest -4 -60 3 minecraft:chest[facing=north,type=single,waterlogged=false] -
+mob minecraft:copper_golem 0.5 -60 0.5 0 111 persistent cooldown=0
+end
+# 83
+scenario golem_part_full ticks=500
+origin 0 0
+chest -3 -60 1 minecraft:chest[facing=north,type=single,waterlogged=false] cobblestone*60,cobblestone*64,-,cobblestone*63
+mob minecraft:copper_golem 0.5 -60 0.5 0 117 persistent cooldown=0 hand=cobblestone*16
+end
+# 84
+scenario golem_idle ticks=400
+origin 0 0
+player 4.5 -60 2.5
+mob minecraft:copper_golem 0.5 -60 0.5 0 118 persistent
+end
+# 85
+scenario cube_alone_301 ticks=400
+origin 0 0
+mob minecraft:sulfur_cube 0.5 -60 0.5 0 301 persistent
+end
+# 86
+scenario cube_alone_302 ticks=400
+origin 0 0
+mob minecraft:sulfur_cube 0.5 -60 0.5 0 302 persistent
+end
+# 87
+scenario cube_player ticks=400
+origin 0 0
+player 6.5 -60 0.5
+mob minecraft:sulfur_cube 0.5 -60 0.5 0 303 persistent
+end
